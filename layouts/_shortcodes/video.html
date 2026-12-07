@@ -1,0 +1,13 @@
+{{- $width := .Get "width" | default 800 | int -}}
+{{- $title := .Get "title" | .Page.RenderString -}}
+{{- $caption := .Get "caption" | .Page.RenderString -}}
+
+{{- with $caption }}
+  <figure>
+    <video height="100%" width="{{ $width }}" controls class="video">
+      <source src="{{ $.Get "src" }}" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <figcaption class="image-caption">{{ . | safeHTML }}</figcaption>
+  </figure>
+{{- end }}

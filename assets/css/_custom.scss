@@ -1,0 +1,174 @@
+.single .content details.image-gallery {
+  position: relative;
+  width: fit-content;
+  max-width: 100%;
+  margin: .5rem auto;
+  padding: .5rem;
+  border-radius: 8px;
+  background-color: rgba(0, 0, 0, .08);
+}
+
+.single .content details.image-gallery[open] > summary::after {
+  display: block;
+  content: "Click the images to see an enlarged version";
+  font-size: .75rem;
+  opacity: .7;
+  font-weight: normal;
+}
+
+.single .content details.image-gallery > summary {
+  padding: .25rem .5rem;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.single .content .image-gallery-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+}
+
+.single .content .image-gallery-content figure {
+  margin: 0;
+}
+
+[theme=dark] .single .content details.image-gallery {
+  background-color: rgba(0, 0, 0, .2);
+}
+
+.header-title-pre .header-logo {
+  display: inline-block;
+  width: 1.5em;
+  height: 1.5em;
+  vertical-align: -.3em;
+  background-color: currentColor;
+  mask: url("/media/Icons/SMT-logo-white.svg") center / contain no-repeat;
+}
+
+.single .content .discord-invite {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: auto;
+  padding: 0.8rem;
+  border: 1px solid rgba(88, 101, 242, 0.4);
+  border-left: 4px solid rgba(88, 101, 242);
+  background-color: rgba(88, 101, 242, 0.1);
+}
+
+.single .content .discord-invite h3 {
+  margin: 0 0 0.4rem;
+}
+
+.single .content .discord-invite p {
+  margin: 0 0.75rem 0 0;
+}
+
+.single .content .discord-invite-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: fit-content;
+  margin: auto;
+  padding: 0.5rem;
+  border-radius: 8px;
+  background-color: #5865f2;
+  font-weight: bold;
+  color: white;
+}
+
+.single .content .discord-invite-button:hover {
+  background-color: #4752c4;
+  color: white;
+}
+
+[theme=dark] .single .content .discord-invite .discord-invite-button {
+  color: white;
+}
+
+.single .content .index-grid {
+  display: grid;
+  grid-template-columns: repeat(var(--index-grid-columns, 2), minmax(0, 1fr));
+}
+
+.single .content .index-card {
+  margin: 0.75rem;
+  padding: 1rem;
+  border: 1px solid $global-border-color;
+  background-color: rgba(130, 225, 255, 0.1);
+  transition: border-color 0.4s ease-out;
+}
+
+.single .content .index-card h1 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.single .content .index-card h2 {
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+
+[theme=dark] .single .content .index-card {
+  border-color: $global-border-color-dark;
+  background-color: rgba(255, 255, 255, .05);
+}
+
+@media (max-width: 640px) {
+  .single .content .index-grid {
+    grid-template-columns: 1fr;
+  }
+    .single .content .discord-invite {
+    flex-direction: column;
+    height: fit-content;
+    text-align: center;
+  }
+  .single .content .discord-invite p {
+  margin: 0 0 0.5rem;
+}
+
+.single .content .index-card {
+  margin: 0 0 1rem 0;
+}
+
+}
+
+@media only screen and (max-width: 960px) {
+  #header-mobile .menu .menu-dropdown > .dropdown-toggle {
+    border-top: 1px solid $global-border-color-dark;
+  }
+}
+
+.footer-container {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0.5rem;
+  background-color: rgba(0, 0, 0, .06);
+}
+
+[theme=dark] .footer-container {
+  background-color: rgba(255, 255, 255, .06);
+}
+
+.video {
+  display: block;
+  max-width: 100%;
+}
+
+.home .home-profile::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: clamp(20rem, 1vw, 40rem);
+  background: url("/media/Icons/smt-logo-black.svg") center / contain no-repeat;
+  transition: background-image 0.3s ease-out;
+}
+
+body[theme="dark"] .home .home-profile::before {
+  background-image: url("/media/Icons/smt-logo-white.svg");
+}

@@ -1,0 +1,31 @@
+# Hugo default output directory
+public/
+/public/
+.public
+/resources/
+resources/
+.resources
+/exampleSite/resources/
+.hugo_build.lock
+**/assets/jsconfig.json
+
+node_modules/
+build/
+test-results/
+playwright-report/
+
+.vscode/settings.json
+.themes/LoveIt-fork/tests
+
+## OS Files
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# OSX
+.DS_Store
+
+# Linux
+.directory

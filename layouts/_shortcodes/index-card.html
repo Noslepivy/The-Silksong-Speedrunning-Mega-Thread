@@ -1,0 +1,5 @@
+<section class="index-card">
+    <h1 id="{{ .Get "id" }}">{{ with .Get "link" }}<a href="{{ . }}">{{ end }}{{ .Get "h1" }}{{ with .Get "link" }}</a>{{ end }}</h1>
+    <h2 id="{{ .Get "id" }}">{{ with .Get "link" }}<a href="{{ . }}">{{ end }}{{ .Get "h2" }}{{ with .Get "link" }}</a>{{ end }}</h2>
+    <div>{{ .Inner | markdownify }}</div>
+</section>

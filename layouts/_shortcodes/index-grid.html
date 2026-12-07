@@ -1,0 +1,4 @@
+{{- $columns := .Get "columns" | default 2 | int -}}
+<div class="index-grid" style="--index-grid-columns: {{ $columns }};">
+    {{ .Inner }}
+</div>

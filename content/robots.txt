@@ -1,0 +1,15 @@
+User-agent: *
+Disallow: /public/
+Disallow: /content/
+Disallow: /themes/
+Disallow: /Downloads/
+Disallow: /gameknowledge/
+Disallow: /glitches/
+Disallow: /glossary/
+Disallow: /guides/
+Disallow: /media/
+Disallow: /routes/
+Disallow: /skips/
+Disallow: /tech/
+
+Sitemap: https://www.silksong-megathread.com/sitemap.xml

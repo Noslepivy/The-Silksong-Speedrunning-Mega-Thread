@@ -1,0 +1,210 @@
+baseURL = 'https://silksong-megathread.fyi/'
+locale = 'en-us'
+title = 'Silksong Speedrunning Megathread'
+theme = 'LoveIt-fork'
+
+[params] # Open Graph default embed image
+  images = ["/media/Icons/SMT-logo-white.png"]
+
+[params.header.title]
+  name= ""
+  pre = '<span class="header-logo" aria-hidden="true"></span>'
+
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+
+[markup.tableOfContents]
+  startLevel = 1
+  endLevel = 3
+
+[[menu.main]]
+  name = "Glossary"
+  identifier = "Glossary"
+  url = "/glossary"
+  weight = 1
+
+[[menu.main]]
+  name = "Routes"
+  identifier = "routes"
+  weight = 2
+
+  [[menu.main]]
+    name = "- Any% Routes"
+    identifier = "routes-any"
+    parent = "routes"
+    url = "/Routes/Any/"
+    weight = 2
+
+  [[menu.main]]
+    name = "- True Ending Routes"
+    identifier = "routes-true-ending"
+    parent = "routes"
+    url = "/Routes/TERoutes/"
+    weight = 2
+    
+  [[menu.main]]
+    name = "- Act 1 Routes"
+    identifier = "routes-act-1"
+    parent = "routes"
+    url = "/Routes/Act1/"
+    weight = 3
+
+  [[menu.main]]
+    name = "- 100% Routes"
+    identifier = "routes-100"
+    parent = "routes"
+    url = "/Routes/100"
+    weight = 4
+    
+  [[menu.main]]
+    name = "- Low % Routes"
+    identifier = "routes-low"
+    parent = "routes"
+    url = "/routes/Low"
+    weight = 5
+
+  [[menu.main]]
+    name = "- All Bosses Routes"
+    identifier = "routes-all-bosses"
+    parent = "routes"
+    url = "/Routes/All-Bosses"
+    weight = 6
+
+[[menu.main]]
+  name = "Skips"
+  identifier = "skips"
+  weight = 3
+
+  [[menu.main]]
+    name = "- Any% Skips"
+    identifier = "skips-any"
+    parent = "skips"
+    url = "/skips/Any/"
+    weight = 2
+
+  [[menu.main]]
+    name = "- True Ending Skips"
+    identifier = "skips-true-ending"
+    parent = "skips"
+    url = "/skips/TE/"
+    weight = 2
+    
+  [[menu.main]]
+    name = "- Act 1 Skips"
+    identifier = "skips-act-1"
+    parent = "skips"
+    url = "/skips/Act1/"
+    weight = 3
+
+  [[menu.main]]
+    name = "- 100% Skips"
+    identifier = "skips-100"
+    parent = "skips"
+    url = "/skips/100"
+    weight = 4
+    
+  [[menu.main]]
+    name = "- Low % Skips"
+    identifier = "skips-low"
+    parent = "skips"
+    url = "/skips/Low"
+    weight = 5
+
+  [[menu.main]]
+    name = "- All Bosses Skips"
+    identifier = "skips-all-bosses"
+    parent = "skips"
+    url = "/skips/All-Bosses"
+    weight = 6
+
+[[menu.main]]
+  name = "Tech"
+  identifier = "tech"
+  weight = 5
+  
+  [[menu.main]]
+    name = "- Combat Tech"
+    parent = "tech"
+    url = "/Tech/Combat"
+    weight = 1
+
+  [[menu.main]]
+    name = "- Movement Tech"
+    parent = "tech"
+    url = "/Tech/Movement"
+    weight = 2
+
+  [[menu.main]]
+    name = "- Misc. Tech"
+    parent = "tech"
+    url = "/Tech/Misc"
+    weight = 3
+
+[[menu.main]]
+  name = "Glitches"
+  identifier = "glitches"
+  weight = 6
+  
+  [[menu.main]]
+    name = "- Minor Glitches"
+    parent = "glitches"
+    url = "/glitches/minor"
+    weight = 1
+
+  [[menu.main]]
+    name = "- Major Glitches"
+    parent = "glitches"
+    url = "/glitches/major"
+    weight = 2
+
+  [[menu.main]]
+    name = "- Bugs"
+    parent = "glitches"
+    url = "/glitches/bugs"
+    weight = 3
+
+[[menu.main]]
+  name = "Game Knowledge"
+  identifier = "knowledge"
+  weight = 7
+
+  [[menu.main]]
+    name = "- The Mist"
+    parent = "knowledge"
+    url = "/GameKnowledge/The-Mist"
+    weight = 1
+  
+  [[menu.main]]
+    name = "- Maps"
+    parent = "knowledge"
+    url = "/GameKnowledge/Maps"
+    weight = 2
+
+  [[menu.main]]
+    name = "- Silk and Soul"
+    parent = "knowledge"
+    url = "/GameKnowledge/Silk-and-Soul"
+    weight = 3
+  
+  [[menu.main]]
+    name = "- Craw Summons"
+    parent = "knowledge"
+    url = "/GameKnowledge/Craw-Summons"
+    weight = 4
+
+  [[menu.main]]
+    name = "- Keybinds"
+    parent = "knowledge"
+    url = "/GameKnowledge/Keybinds"
+    weight = 5
+
+[[menu.main]]
+  name = "Guides"
+  identifier = "guides"
+  weight = 8
+
+  [[menu.main]]
+    name = "- Downpatching & ID's"
+    parent = "guides"
+    url = "/Guides/Downpatching"
+    weight = 5

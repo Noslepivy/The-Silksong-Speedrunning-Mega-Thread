@@ -1,0 +1,12 @@
+{{- $summary := .Get "summary" | default "Image Gallery" -}}
+{{- $toggle := .Get "toggle" | default "collapsed" | lower -}}
+{{- if not (in (slice "open" "collapsed") $toggle) -}}
+{{- end -}}
+<details class="image-gallery"{{ if eq $toggle "open" }} open{{ end }}>
+    <summary>
+        {{ $summary }}
+    </summary>
+    <div class="image-gallery-content">
+        {{ .Inner }}
+    </div>
+</details>
