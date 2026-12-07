@@ -2,7 +2,7 @@
  "compilerOptions": {
   "paths": {
    "*": [
-    "..\\themes\\LoveIt-fork\\assets\\*"
+    "..\\themes\\LoveIt-Fork\\assets\\*"
    ]
   }
  }
