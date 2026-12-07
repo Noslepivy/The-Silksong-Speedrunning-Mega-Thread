@@ -12,4 +12,4 @@ Disallow: /routes/
 Disallow: /skips/
 Disallow: /tech/
 
-Sitemap: https://www.silksong-megathread.com/sitemap.xml
+Sitemap: https://www.silksong-megathread.fyi/sitemap.xml
