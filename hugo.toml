@@ -1,7 +1,7 @@
 baseURL = 'https://silksong-megathread.fyi/'
 locale = 'en-us'
 title = 'Silksong Speedrunning Megathread'
-theme = 'LoveIt-fork'
+theme = 'LoveIt-Fork'
 
 [params] # Open Graph default embed image
   images = ["/media/Icons/SMT-logo-white.png"]

@@ -15,7 +15,7 @@ test-results/
 playwright-report/
 
 .vscode/settings.json
-.themes/LoveIt-fork/tests
+.themes/LoveIt-Fork/tests
 
 ## OS Files
 # Windows
