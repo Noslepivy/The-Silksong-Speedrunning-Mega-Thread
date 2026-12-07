@@ -7,8 +7,8 @@ description: A compendium of speedrunning explanations for Silksong speedrunning
 
 {{< admonition type=info title="Construction note / How you can contribute" open=false >}} 
 - The Megathread is currently under construction and will take a WHILE to complete. Any and all help is appreciated.  
-- If you'd like to contribute, there is now an existing thread [LINK] inside the HKSR discord resource post for this very site. Where you can comment on any corrections, or ping me to provide any additions you'd like.    
-- If you're more technically minded, and feel confident doing so, you can directly edit and contribute by heading to the [main github source](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread) of this page, and creating a PR for the `content` folder where the majority of the content of this site lives, you'll only need to provide and edit the page with markdown (or you can get fancy with shortcodes and html if you like), no coding knowledge needed.  
+- If you'd like to contribute, there is now an existing thread inside the [HKSR discord resource post](https://discord.com/channels/772964112908156938/1579640461667213365) for this very site. Where you can comment on any corrections, or ping me to provide any additional resources you have.    
+- If you're more technically minded, and feel confident doing so, you can directly edit and contribute by heading to the [main github source](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread) of this page, and creating a PR for any content within the `content` folder where the majority of the site lives, you'll only need to provide and edit the page with markdown, no coding knowledge needed (or you can get fancy with shortcodes and html if you like).  
 - I am only one person, and can only read and edit so much, so it may take a while for edits to be made, or this site to be "finished". Thanks for your understanding <3
 {{< /admonition >}}
 
