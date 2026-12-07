@@ -22,9 +22,9 @@ By taking advantage of both dash resetting your nail cooldown, and air dashes be
 
 To essentially double your DPS compared to normal combat
 {{< image-gallery summary="Show Videos" >}}
-{{< image src="/media/gifs/combat-tech/nail-dash-reset.gif" title="Using dash to skip the needle cooldown mid air" caption="Arial Nail Dash Resets with inputs" >}}
-{{< image src="/media/gifs/combat-tech/nail-jump-dash.gif" title="Using dash to skip the needle cooldown while remaining low to the ground" caption="Grounded Nail Dash Resets with inputs" >}}
-{{< image src="/media/gifs/combat-tech/nail-jump-dash-slow.gif" title="A slowed version of the above combo" caption="Slowed Grounded Nail Dash Resets" >}}
+{{< image src="media/gifs/combat-tech/nail-dash-reset.gif" title="Using dash to skip the needle cooldown mid air" caption="Arial Nail Dash Resets with inputs" >}}
+{{< image src="media/gifs/combat-tech/nail-jump-dash.gif" title="Using dash to skip the needle cooldown while remaining low to the ground" caption="Grounded Nail Dash Resets with inputs" >}}
+{{< image src="media/gifs/combat-tech/nail-jump-dash-slow.gif" title="A slowed version of the above combo" caption="Slowed Grounded Nail Dash Resets" >}}
 {{< /image-gallery >}}
 
 ## Pogo dash slash

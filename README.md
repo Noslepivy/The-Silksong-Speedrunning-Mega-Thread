@@ -2,7 +2,7 @@
 
 This is the build repo for the [SMT site](http://www.silksong-megathread.fyi), containing information for all sort of speedrunning resources for Hollow Knight: Silksong.
 
-![SMT Home](/content/Media/Icons/SMT-Home.png)
+![SMT Home](/content/media/icons/smt-home.png)
 
 If you didn't mean to land here, you can head by to the site [here](http://www.silksong-megathread.fyi).
 
