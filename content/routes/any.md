@@ -12,8 +12,8 @@ There are a few different routes for any% NMG. The main differences being:
 - Either getting or skipping Drifters Cloak (Cloak vs Cloakless)
 - Entering Act 2 via a "Bell route" (Opting activate Bell Shrines to defeat Last Judge) or Mist route (Opting to traverse the Mist and fight Phantom)
 > [!TIP] Downpatching
->If you plan on running a route for the Cloakless leaderboard you will need to downpatch your game to 1.0.28324  
->You can learn how to downpatch your game with [this video guide](https://www.youtube.com/watch?v=0Dywy01mkcY&list=PLA1yO3IrXAJg&index=4) or [this text guide](https://www.speedrun.com/silksong/guides/6puuo).
+> If you plan on running a route for the Cloakless leaderboard you will need to downpatch your game to 1.0.28324  
+> You can learn how to downpatch your game with [on the downpatching page](/guides/downpatching).
 # Cloakless Routes
 Cloakless runs are faster than cloak routes below, but both have separate leaderboards.
 Cloakless routes are ran on Release Patch (1.0.28324) in order to take advantage of the [Underworks cloakless walljump](/skips/sny/#underworks-cloakless-walljump), only available on that patch. These routes will not work on any other patch. Cloakless runs go through the mist, saving time from better routing, not having to visit bell shrines, skipping Drifter's cloak, and skipping certain bosses. 
