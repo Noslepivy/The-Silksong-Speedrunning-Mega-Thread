@@ -24,27 +24,27 @@ On patches below 1.0.29242, at any point you can choose to "juggle" a room, wher
 # Labeled Maps and spawning mechanics
 ## Wraith Spawns
 {{< image-gallery >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m1-wraiths.png" caption="M1 Wraith spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m2-wraiths.png" caption="M2 Wraith spawns" width="170" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m3-wraiths.png" caption="M3 Wraith spawns" width="60" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m4-wraiths.png" caption="M4 Wraith spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m5-wraiths.png" caption="M5 Wraith spawns" width="150" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m6-wraiths.png" caption="M6 Wraith spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m7-wraiths.png" caption="M7 Wraith spawns" width="80" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Wraith-Spawns/m8-wraiths.png" caption="M8 Wraith spawns" width="120" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m1-wraiths.png" caption="M1 Wraith spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m2-wraiths.png" caption="M2 Wraith spawns" width="170" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m3-wraiths.png" caption="M3 Wraith spawns" width="60" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m4-wraiths.png" caption="M4 Wraith spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m5-wraiths.png" caption="M5 Wraith spawns" width="150" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m6-wraiths.png" caption="M6 Wraith spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m7-wraiths.png" caption="M7 Wraith spawns" width="80" >}}
+{{< image src="/media/screenshots/mist-maps/wraith-spawns/m8-wraiths.png" caption="M8 Wraith spawns" width="120" >}}
 {{< /image-gallery >}}
 The primary hazard in the maze are hostile wraiths, which begin spawning in the second room. The number of wraiths per room increases as the player progresses, starting with up to 2 wraiths in the second room, 3 in the third, up to 4 in the first room past the crossing, and up to 5 from there onwards. The total number in later rooms depends on the size of the room itself (smaller rooms max out at 3 wraiths). Wraiths begin spawning even if the player takes an incorrect exit in the first room of the maze, and once they begin spawning they correlate to the player’s score. If the player fails the final room, for example, no more than 2 wraiths will spawn on the reset. Additionally, rooms with less spawn points than the current spawn amount can only spawn as many wraiths as the spawn points allow - For example, if you have completed 5 rooms up-to 5 wraiths are expected to spawn, but with M7 only having 3 spawn points, only 3 wraiths will spawn (populating all 3 spaces).
 
 ## Moth Spawns
 {{< image-gallery >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m1-moths.png" caption="M1 Moth spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m2-moths.png" caption="M2 Moth spawns" width="170" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m3-moths.png" caption="M3 Moth spawns" width="60" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m4-moths.png" caption="M4 Moth spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m5-moths.png" caption="M5 Moth spawns" width="150" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m6-moths.png" caption="M6 Moth spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m7-moths.png" caption="M7 Moth spawns" width="80" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Moth-Maps/m8-moths.png" caption="M8 Moth spawns" width="120" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m1-moths.png" caption="M1 Moth spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m2-moths.png" caption="M2 Moth spawns" width="170" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m3-moths.png" caption="M3 Moth spawns" width="60" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m4-moths.png" caption="M4 Moth spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m5-moths.png" caption="M5 Moth spawns" width="150" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m6-moths.png" caption="M6 Moth spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m7-moths.png" caption="M7 Moth spawns" width="80" >}}
+{{< image src="/media/screenshots/mist-maps/moth-maps/m8-moths.png" caption="M8 Moth spawns" width="120" >}}
 {{< /image-gallery >}}
 The lightmoths which the player must use to identify room solutions spawn randomly across a set of predetermined spawn points per room. This results in a large number of possible spawn set permutations in each room, though some rooms seem to have more variance than others due to a difference in number of possible spawn points versus how many moths are actually spawned (M4 is the notable outlier in having high variance).
 - M1 will populate 2 out of the 3 possible spawns (2/3)
@@ -58,39 +58,39 @@ The lightmoths which the player must use to identify room solutions spawn random
 
 ## Wraith and moth spawns together
 {{< image-gallery >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m1-combined.png" caption="M1 Moth + Wraith spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m2-combined.png" caption="M2 Moth + Wraith spawns" width="170" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m3-combined.png" caption="M3 Moth + Wraith spawns" width="60" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m4-combined.png" caption="M4 Moth + Wraith spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m5-combined.png" caption="M5 Moth + Wraith spawns" width="150" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m6-combined.png" caption="M6 Moth + Wraith spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m7-combined.png" caption="M7 Moth + Wraith spawns" width="80" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Combined-Maps/m8-combined.png" caption="M8 Moth + Wraith spawns" width="120" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m1-combined.png" caption="M1 Moth + Wraith spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m2-combined.png" caption="M2 Moth + Wraith spawns" width="170" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m3-combined.png" caption="M3 Moth + Wraith spawns" width="60" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m4-combined.png" caption="M4 Moth + Wraith spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m5-combined.png" caption="M5 Moth + Wraith spawns" width="150" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m6-combined.png" caption="M6 Moth + Wraith spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m7-combined.png" caption="M7 Moth + Wraith spawns" width="80" >}}
+{{< image src="/media/screenshots/mist-maps/combined-maps/m8-combined.png" caption="M8 Moth + Wraith spawns" width="120" >}}
 {{< /image-gallery >}}
 
 ## Trap Spawns
 {{< image-gallery >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m1-traps.png" caption="M1 trap spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m2-traps.png" caption="M2 trap spawns" width="170" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m3-traps.png" caption="M3 trap spawns" width="60" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m4-traps.png" caption="M4 trap spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m5-traps.png" caption="M5 trap spawns" width="150" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m6-traps.png" caption="M6 trap spawns" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m7-traps.png" caption="M7 trap spawns" width="80" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Trap-Spawns/m8-traps.png" caption="M8 trap spawns" width="120" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m1-traps.png" caption="M1 trap spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m2-traps.png" caption="M2 trap spawns" width="170" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m3-traps.png" caption="M3 trap spawns" width="60" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m4-traps.png" caption="M4 trap spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m5-traps.png" caption="M5 trap spawns" width="150" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m6-traps.png" caption="M6 trap spawns" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m7-traps.png" caption="M7 trap spawns" width="80" >}}
+{{< image src="/media/screenshots/mist-maps/trap-spawns/m8-traps.png" caption="M8 trap spawns" width="120" >}}
 {{< /image-gallery >}}
 All traps are part of a set, the number of trap sets that spawn is determined by the number of trap sets available for that scene multiplied by the mist level multiplier (0.25/0.25/0.35/0.5/0.7)(this value is always rounded up). A trap is then randomly selected from each chosen set and spawned in. The traps denoted by numbers are part of trap sets, the ones denoted by letters are not part of trap sets and are always spawned, again picking randomly from the available options. The squares in the top left are non-trapped platforms or non-existent objects.
 
 ## Room hitboxes only
 {{< image-gallery >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m1-colliders.png" caption="M1 Hitboxes" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m2-colliders.png" caption="M2 Hitboxes" width="170" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m3-colliders.png" caption="M3 Hitboxes" width="60" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m4-colliders.png" caption="M4 Hitboxes" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m5-colliders.png" caption="M5 Hitboxes" width="150" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m6-colliders.png" caption="M6 Hitboxes" width="200" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m7-colliders.png" caption="M7 Hitboxes" width="80" >}}
-{{< image src="/Media/Screenshots/Mist-Maps/Collider-Maps/m8-colliders.png" caption="M8 Hitboxes" width="120" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m1-colliders.png" caption="M1 Hitboxes" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m2-colliders.png" caption="M2 Hitboxes" width="170" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m3-colliders.png" caption="M3 Hitboxes" width="60" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m4-colliders.png" caption="M4 Hitboxes" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m5-colliders.png" caption="M5 Hitboxes" width="150" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m6-colliders.png" caption="M6 Hitboxes" width="200" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m7-colliders.png" caption="M7 Hitboxes" width="80" >}}
+{{< image src="/media/screenshots/mist-maps/collider-maps/m8-colliders.png" caption="M8 Hitboxes" width="120" >}}
 {{< /image-gallery >}}
 
 # Additional resources

@@ -45,7 +45,7 @@
   height: 1.5em;
   vertical-align: -.3em;
   background-color: currentColor;
-  mask: url("/media/Icons/SMT-logo-white.svg") center / contain no-repeat;
+  mask: url("/media/icons/smt-logo-white.svg") center / contain no-repeat;
 }
 
 .single .content .discord-invite {
@@ -165,10 +165,10 @@
   display: block;
   width: 100%;
   height: clamp(20rem, 1vw, 40rem);
-  background: url("/media/Icons/smt-logo-black.svg") center / contain no-repeat;
+  background: url("/media/icons/smt-logo-black.svg") center / contain no-repeat;
   transition: background-image 0.3s ease-out;
 }
 
 body[theme="dark"] .home .home-profile::before {
-  background-image: url("/media/Icons/smt-logo-white.svg");
+  background-image: url("/media/icons/smt-logo-white.svg");
 }

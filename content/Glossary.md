@@ -36,23 +36,23 @@ A list of terms relating to speedrunning, with links to their locations in the m
 | TFT (T-FT) | Time Minus Fixed Time |  The desync between when physics is calculated and when frames get rendered. It affects everything, among which is nonsense including, but not limited to, position interpolation - which can give you "rng" softfall in Hollow Knight. |
 | TP | Time Passes | A game mechanic that triggers when benching, or saving and quitting. That is used to count, and progress some events. |
 | TPE | Time Passes Elsewhere | A game mechanic that triggers when benching, or saving and quitting, specifically outside of the area an event needs to trigger. Again used to progress some game events. |
-| WP | Wish Points | The invisible points you receive after completing wishes, required for [Silk and Soul](/GameKnowledge/Silk-and-Soul)
+| WP | Wish Points | The invisible points you receive after completing wishes, required for [Silk and Soul](/gameknowledge/silk-and-soul)
 
 ## Speed Tech 
 | Term  | Meaning | Explanation |
 | ------------- | ------------- | ------------- |
-| Coyote Jump |  | Coyote time (often referred to as a coyote jump / coyote frames) is a game design mechanic that lets a player jump for a brief grace period after walking / running off a ledge (named after 'Wilde E. Coyote' from the cartoon 'Road Runner') making for better feeling platforming. In speedrunning we take advantage of this "grace period" in full to cross larger gaps. See [Coyote Jump](/Tech/Movement/#coyote-jumps) for more info. |
+| Coyote Jump |  | Coyote time (often referred to as a coyote jump / coyote frames) is a game design mechanic that lets a player jump for a brief grace period after walking / running off a ledge (named after 'Wilde E. Coyote' from the cartoon 'Road Runner') making for better feeling platforming. In speedrunning we take advantage of this "grace period" in full to cross larger gaps. See [Coyote Jump](/tech/movement/#coyote-jumps) for more info. |
 | CSS | Cocoon Skip Skip | Referring to a skip, that previously used a cocoon, but now skips using the cocoon. Often specifically refers to [Mt.Fay CSS](/) |
-| DDG | Down Dash Glide | Pogo-ing on object or enemy then down-dashing, creating a gliding effect for a speed boost. See more at [DDG on the movement page](/Tech/Movement/#down-dash-glide-ddg). |
-| Lazyman Jump |  | A lazyman jump is a jump, larger than your standard jump (but smaller than the bellow step jump) which takes advantage of [coyote frames](/glossary/?search=coyote) but vertically, instead of horizontally. See [Stepjumps](/Tech/Movement/#stepjumps--lazyman-jumps) for more info. |
-| Stepjump |  | A jump larger than your standard jump, taking advantage of [coyote frames](/glossary/?search=coyote) but vertically instead of horizontally, to actually jump twice rapidly and gain more height. See [Stepjumps](/Tech/Movement/#stepjumps--lazyman-jumps) for more info. |
-| Wounce | Wall Bounce (Spear) | Also called a [wall cancel Spear](/Tech/Combat/#wall-cancel-spears), using a wall to end the Spear animation early.
+| DDG | Down Dash Glide | Pogo-ing on object or enemy then down-dashing, creating a gliding effect for a speed boost. See more at [DDG on the movement page](/tech/movement/#down-dash-glide-ddg). |
+| Lazyman Jump |  | A lazyman jump is a jump, larger than your standard jump (but smaller than the bellow step jump) which takes advantage of [coyote frames](/glossary/?search=coyote) but vertically, instead of horizontally. See [Stepjumps](/tech/movement/#stepjumps--lazyman-jumps) for more info. |
+| Stepjump |  | A jump larger than your standard jump, taking advantage of [coyote frames](/glossary/?search=coyote) but vertically instead of horizontally, to actually jump twice rapidly and gain more height. See [Stepjumps](/tech/movement/#stepjumps--lazyman-jumps) for more info. |
+| Wounce | Wall Bounce (Spear) | Also called a [wall cancel Spear](/tech/combat/#wall-cancel-spears), using a wall to end the Spear animation early.
 
 ## Glitched Terms
 | Term  | Meaning | Explanation |
 | ------------- | ------------- | ------------- |
-| MMS | [Main Menu Storage](/Glitches/Major/#main-menu-storage-mms) |  |
-| [Room Dupe](/Glitches/Major/#room-duping) |  |  |
+| MMS | [Main Menu Storage](/glitches/major/#main-menu-storage-mms) |  |
+| [Room Dupe](/glitches/major/#room-duping) |  |  |
 
 ## Speedrun Categories
 | Term  | Meaning | Explanation |

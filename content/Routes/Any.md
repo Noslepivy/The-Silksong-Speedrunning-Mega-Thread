@@ -16,10 +16,10 @@ There are a few different routes for any% NMG. The main differences being:
 >You can learn how to downpatch your game with [this video guide](https://www.youtube.com/watch?v=0Dywy01mkcY&list=PLA1yO3IrXAJg&index=4) or [this text guide](https://www.speedrun.com/silksong/guides/6puuo).
 # Cloakless Routes
 Cloakless runs are faster than cloak routes below, but both have separate leaderboards.
-Cloakless routes are ran on Release Patch (1.0.28324) in order to take advantage of the [Underworks cloakless walljump](/Skips/Any/#Underworks-Cloakless-Walljump), only available on that patch. These routes will not work on any other patch. Cloakless runs go through the mist, saving time from better routing, not having to visit bell shrines, skipping Drifter's cloak, and skipping certain bosses. 
+Cloakless routes are ran on Release Patch (1.0.28324) in order to take advantage of the [Underworks cloakless walljump](/skips/sny/#underworks-cloakless-walljump), only available on that patch. These routes will not work on any other patch. Cloakless runs go through the mist, saving time from better routing, not having to visit bell shrines, skipping Drifter's cloak, and skipping certain bosses. 
 
 {{< admonition type=question title="But aren't there ways to do Cloakless runs on Later Patches?" open=false >}}
-Technically, *yes* you can do a cloakless run on later patches by using the Reaper Crest pogo and/or Flea Brew stalling at the [Underworks cloakless walljump](/Skips/Any/#Underworks-Cloakless-Walljump), or performing multiple glitches to skip it entirely. However, it is slow to collect reapers crest, incredibly difficult to stall only using flea brew, and naturally glitched runs make use of more than enough tech, never worrying about cloak. Making cloakless runs almost irrelevant on later patches, being faster / more efficient on Release Patch.
+Technically, *yes* you can do a cloakless run on later patches by using the Reaper Crest pogo and/or Flea Brew stalling at the [Underworks cloakless walljump](/skips/sny/#underworks-cloakless-walljump), or performing multiple glitches to skip it entirely. However, it is slow to collect reapers crest, incredibly difficult to stall only using flea brew, and naturally glitched runs make use of more than enough tech, never worrying about cloak. Making cloakless runs almost irrelevant on later patches, being faster / more efficient on Release Patch.
 {{< /admonition>}}
 
 ## Key route
@@ -27,7 +27,7 @@ Key route is fastest of all any% NMG routes (~90-120 seconds faster than LP bell
 {{< admonition type=abstract title="Key route resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=any-key)  
 [- Notes](https://docs.google.com/document/d/1rtaFWnCfjKbjCHEoIUKIjb5ehHPDT9IoKQPqUhGk50I)  
-[- Mist guide and resources Page](/GameKnowledge/The-Mist)  
+[- Mist guide and resources Page](/gameknowledge/the-mist)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/Any.Key.route.Savestates.zip)  
 [- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/Any.Key.Route.LiveSplit.IL.s.zip)  
 {{< /admonition >}}
@@ -37,7 +37,7 @@ Flea route is ~~cutest~~ slower than key, but was originally more popular. Colle
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=any-fleas)  
 [- Notes](https://docs.google.com/document/d/1yA3h72XDO3627Hs_8m6ag0cZPAH8-7jlGK4Xkduuskc/edit?tab=t.0#heading=h.3hhwjgh3sfaf)  
 [- Video guide](https://www.youtube.com/playlist?list=PLnd-PMBTsX4ZrfOZDpup2Gg7OyH96dq-S)  
-[- Mist guide and resources Page](/GameKnowledge/The-Mist)  
+[- Mist guide and resources Page](/gameknowledge/the-mist)  
 [- Savestates (OLD)](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/OLD.Any.Flea.route.Savestates.zip)  
 [- LiveSplit IL's (OLD)](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/Any.Flea.route.LiveSplit.IL.s.zip)
 {{< /admonition >}}
@@ -47,7 +47,7 @@ The below cloak routes are run on later patches of the game, and get Drifters Cl
 - Typically ran on 1.0.29242 to take advantage of the nail upgrade cutscene skip, and Lace 2's broken hitboxes, however it can be ran on any patch.
 
 This is by far the most popular route, due to it being fairly beginner-friendly and a great entry point for speedrunning. Bells gets 5 bell shrines, fights The Last Judge to go through the Grand Gate for Act 2. It's ~20 seconds faster than a cloak mist due to some tricky skips in Blasted Steps, and a craw pogo to Greymoor bell. There are easier alternatives to these skips, however, by doing the slower, easier version, you lose the 20-second time save this route has over a Cloaked Mist. This route without the skips may be the easiest for beginners, and is good practice if you want to add the skips in later.  
-Additionally the bell route may take advantage of the tool [Sawtooth Circlet](https://hollowknight.wiki/w/Sawtooth_Circlet) in order to kill bosses incredibly quickly with [Sawtooth turn-arounds](/Tech/Combat/#sawtooth-turn-arounds). But requires running on 1.0.28714. The sawtooth route can be found within the discord, notably the [Any% Sawtooth Thread](https://discord.com/channels/772964112908156938/1419882702722699374) as it's not the most popular route.
+Additionally the bell route may take advantage of the tool [Sawtooth Circlet](https://hollowknight.wiki/w/Sawtooth_Circlet) in order to kill bosses incredibly quickly with [Sawtooth turn-arounds](/tech/combat/#sawtooth-turn-arounds). But requires running on 1.0.28714. The sawtooth route can be found within the discord, notably the [Any% Sawtooth Thread](https://discord.com/channels/772964112908156938/1419882702722699374) as it's not the most popular route.
 {{< admonition type=abstract title="Bell route resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=any-bells)  
 [- Notes](https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.gxdxsxf2j77q#heading=h.umnydksznp6v)  
@@ -63,13 +63,13 @@ This was the original any% route when speedrunning first started; multiple route
 {{< admonition type=abstract title="Bell route resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=any-mist)  
 [- Notes](https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.0#heading=h.umnydksznp6v)  
-[- Mist guide and resources Page](/GameKnowledge/The-Mist)  
+[- Mist guide and resources Page](/gameknowledge/the-mist)  
 [- Savestate pack (OLD)](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/OLD.Any.Cloak.Mist.Savestates.zip)  
 {{< /admonition >}}
 
 # Any % All Glitches
 
-The All Glitches run has had a few different routes over time but overall have been quite similar in nature. A beginner guide / route is covered below (with a couple of diverging paths, in order to avoid particularly difficult sets of rooms), highly recommended for new runners - Alongside the current optimal route (taking the Far Fields Bellway bench, for noclip). Glitched runs are done on either version 1.0.28497, 1.0.28561, 1.0.28650, or 1.0.28714 (specifically the "Good" 714 before the unity security patch) of the game to take advantage of glitches such as [Main Menu Storage](/Glitches/Major/#main-menu-storage-mms) (AKA MMS), (A LOT of) [Room Duping](/Glitches/Major/#room-duping), and [Noclip](/Glitches/Major/#noclip).
+The All Glitches run has had a few different routes over time but overall have been quite similar in nature. A beginner guide / route is covered below (with a couple of diverging paths, in order to avoid particularly difficult sets of rooms), highly recommended for new runners - Alongside the current optimal route (taking the Far Fields Bellway bench, for noclip). Glitched runs are done on either version 1.0.28497, 1.0.28561, 1.0.28650, or 1.0.28714 (specifically the "Good" 714 before the unity security patch) of the game to take advantage of glitches such as [Main Menu Storage](/glitches/major/#main-menu-storage-mms) (AKA MMS), (A LOT of) [Room Duping](/glitches/major/#room-duping), and [Noclip](/glitches/major/#noclip).
 
 {{< admonition type=abstract title="Any% All Glitches resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=any-ag) (works for either route)  
@@ -94,4 +94,4 @@ A discussion thread for ROOMSOB can be found within the discord.
 - [Mist Strats Thread](https://discord.com/channels/772964112908156938/1526659889512976506)  
 A discussion thread for the best Mist strategies within the discord.  
 
-- You may also want to visit [The Mist Page](/GameKnowledge/The-Mist) in this repo for more information on the mist.
+- You may also want to visit [The Mist Page](/gameknowledge/the-mist) in this repo for more information on the mist.

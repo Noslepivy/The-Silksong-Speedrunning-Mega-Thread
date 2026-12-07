@@ -61,7 +61,7 @@ Low % collects only 5% throughout the run -
 
 {{< admonition type=question title="Why enter Act 2 through the Mist and not Bell route, or Wisp Thicket, skipping Needolin and/or Cross Stitch?" open=false >}}
 - Bell route could skip getting Cross Stitch (-1%) but requires collecting Silk Spear (+1%) to free Bell Beast, and then defeating Bell Beast (+1% collecting the Silk Heart) to gain access to the Marrow bellshrine. Overall being 6% compared to the Mist being 5%. Despite Needolin not being needed in Bell route, it is unfortunately unavoidable to pick up as the Bellhart Bell is right after it.
-- Entering Act 2 through Wisp Thicket could skip getting Needolin (on patches before 1.0.28891) and Cross Stitch, but hard-requires Faydown Cloak - as there is an invisible blocker at the entrance preventing even [tool pogos](/Tech/Movement/#tool-pogos) getting up there, that only disappears once Faydown Cloak is acquired. See the below "What if we got Faydown Cloak in Act 1?" for more info.
+- Entering Act 2 through Wisp Thicket could skip getting Needolin (on patches before 1.0.28891) and Cross Stitch, but hard-requires Faydown Cloak - as there is an invisible blocker at the entrance preventing even [tool pogos](/tech/movement/#tool-pogos) getting up there, that only disappears once Faydown Cloak is acquired. See the below "What if we got Faydown Cloak in Act 1?" for more info.
 {{< /admonition>}}
 
 {{< admonition type=question title="But what if we got Faydown Cloak in Act 1?" open=false >}}
@@ -94,7 +94,7 @@ An older route, that is slightly more lenient, making the Widow memory platformi
 # Low % True Ending
 One of the hardest runs you can do for Silksong, with various routing options. Aiming to complete the true ending of the game with as few completion % as possible.
 {{< index-card h2="Percent Rundown" >}}
-Low % True Ending collects only 13% throughout the run, the majority of which is simply a side effect of needing to complete [Silk and Soul](/GameKnowledge/Silk-and-Soul) to enter Act 3. - 
+Low % True Ending collects only 13% throughout the run, the majority of which is simply a side effect of needing to complete [Silk and Soul](/gameknowledge/silk-and-soul) to enter Act 3. - 
 - **Silkspear:** For freeing Bell Beast (see below)
 - **Bell Beast's Silk Heart:** Defeating Bell Beast is required to activate the Marrow Bellshrine, and to unlock the "Bone Bottom Repairs" wish (A requirement of Silk and Soul. It should be noted that on patch 1.0.29909 an alternate condition for Bone Bottom wish board to appear (usually defeating Bell Beast) was added (visiting Shellwood). This doesn't mean anything for Low TE NMG as the Marrow Bell is still needed, so Bell Beast is unavoidable, however for Low TE *All Glitches* it matters significantly)
 - **Cling Grip:** Needed for multiple movement sections.
@@ -115,7 +115,7 @@ The above items make for 12%, where the final % actually varies depending on the
 {{< /index-card >}}
 {{< admonition type=question title="What's the deal with the Wishes?" open=false >}}
 Prepare yourself for a whole lot of text.
-- The main "elephant in the room" requirement for every Act 3 category is [Silk and Soul](/GameKnowledge/Silk-and-Soul). You can visit Silk and Soul page for more info, but lets focus on the Wish requirements for Low TE as they're unique here.
+- The main "elephant in the room" requirement for every Act 3 category is [Silk and Soul](/gameknowledge/silk-and-soul). You can visit Silk and Soul page for more info, but lets focus on the Wish requirements for Low TE as they're unique here.
 
 Silk and Soul has 10 *mandatory* wishes that need to be completed, and then an *additional* 17 Wish Points are required. Where most wishes give 1 Wish point, with the exception of courier deliveries only giving 0.5 Wish points (and only on the first time they are completed).  
 Naturally low% wants to avoid wishes that require or gain % completion when getting these additional 17 Wish points.  
@@ -214,7 +214,7 @@ There aren't many resources, nor completed runs to reference. If you're after mo
 
 {{< index-card h2="Percent Rundown" >}} 
 It has been confirmed that Low TE AG can be completed as little as 6%. *However*, there is a **hypothetical** route that lowers this to 5% but it's yet to be proven possible by anyone.  
-The 6% that LOW TE AG gets (similar to Low TE most of which are a requirement for SIlk and Soul, you can visit the [Silk and Soul](/GameKnowledge/Silk-and-Soul) page for more info) is:
+The 6% that LOW TE AG gets (similar to Low TE most of which are a requirement for SIlk and Soul, you can visit the [Silk and Soul](/gameknowledge/silk-and-soul) page for more info) is:
 - **Bell Beast's Silk heart:** Defeating Bell Beast Required* to unlock the "Bone Bottom Repairs" wish (A requirement of Silk and Soul. Large asterisk on this, see the below hypothetical 5% run information)
 - **Needolin:** "Crawbug Clearing" is a requirement of Silk and Soul. "Crawbug Clearing" requires Widow to be dead to appear, making Needolin unavoidable to pickup.
 - **One Needle Upgrade:** A requirement for "Bellhart's Glory" donation wish (A requirement of Silk and Soul)
@@ -222,7 +222,7 @@ The 6% that LOW TE AG gets (similar to Low TE most of which are a requirement fo
 - **Silk Soar:** Required to complete “SEEK: Spell Seeker” task step in Act 3 (You physically cannot advance this task without Silk Soar in your inventory, the Shamans will tell you to go to the Abyss)
 - **Everbloom:** Required to enter the Lost Lace fight.
 
-You may notice a lot of the "unavoidable" Silk and Soul % requirements for NMG are actually skip-able for AG. This is with thanks to a plethora of glitches allowing runners never pickup wish rewards such as the Crafting Kit from "Crawbug Clearing", or Throwing Ring from "Trials End", whilst still finishing said wishes with [pause storage](/Glithes/Major/#pause-storage); skipping movement abilities, by making use of [noclip](/Glitches/Major/#noclip) and [room duping](/Glitches/Major/#room-duping); and gaining the ability to *use* Silk Spear without ever truly picking it up, and never gaining these %.  
+You may notice a lot of the "unavoidable" Silk and Soul % requirements for NMG are actually skip-able for AG. This is with thanks to a plethora of glitches allowing runners never pickup wish rewards such as the Crafting Kit from "Crawbug Clearing", or Throwing Ring from "Trials End", whilst still finishing said wishes with [pause storage](/glitches/major/#pause-storage); skipping movement abilities, by making use of [noclip](/glitches/major/#noclip) and [room duping](/glitches/major/#room-duping); and gaining the ability to *use* Silk Spear without ever truly picking it up, and never gaining these %.  
 
 **\*The hypothetical 5% Bell Beast Skip:**  
 As mentioned above Bell Beast's Silk Heart is required™ ... *on patches below 1.0.29909*. As of patch 1.0.29909, an alternate condition for Bone Bottom's wish wall to appear was added (which is needed for the required "Bone Bottom Repairs" donation wish) actually meaning it would appear from defeating Bell Beast, and now *also* upon visiting Shellwood. For NMG this means nothing, as they still need to defeat Bell Beast to activate the Marrow Bellshrine. But for AG this is catastrophic since the Bellshrine can be reached with room duping, meaning defeating Bell Beast is no longer needed at all.  

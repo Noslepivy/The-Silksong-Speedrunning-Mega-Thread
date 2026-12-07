@@ -12,7 +12,7 @@ A collection of True Ending routes, with an explanation of their differences, li
 # True Ending No Major Glitches
 ## True Ending 1.0.28891
 This is the current fastest route for TE.  
-It is ran on version 1.0.28891, mainly to take advantage of [Voltvessel Pogos](/Tech/Movement/#voltvessel-pogos) which are not possible in later patches.
+It is ran on version 1.0.28891, mainly to take advantage of [Voltvessel Pogos](/tech/movement/#voltvessel-pogos) which are not possible in later patches.
 {{< admonition type=abstract title="TE 891 resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=te-891)  
 [- Milanote (Notes)](https://app.milanote.com/1X4gnD1wu2Ks9O/silksong-true-ending-patch-1028891?p=Ug6mw9f6KRi)  
@@ -22,7 +22,7 @@ No current guide, however the notes are very extensive, and you can always watch
 {{< /admonition >}}
 
 ## True Ending LP
-Later patch True ending runs are typically slower, as they cannot do [Voltvessel Pogos](/Tech/MovementTech/#voltvessel-pogos) but prevent the need to downpatch your game.  
+Later patch True ending runs are typically slower, as they cannot do [Voltvessel Pogos](/tech/movementTech/#voltvessel-pogos) but prevent the need to downpatch your game.  
 This route is possible to do on all patches.
 {{< admonition type=abstract title="TE LP resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=te)  
@@ -54,7 +54,7 @@ A discussion thread for COMSOB and ROOMSOB can be found within the discord.
 A discussion thread for the best times to use Flea Brew throughout the run.
 - [Old defunct reroute thread](https://discord.com/channels/772964112908156938/1466529157918753000)  
 A thread for an older reroute discussion for TE. It's no longer in use, but contains various timings, that are still useful for routing.
-- [Silk and Soul requirements](/GameKnowledge/Silk-and-Soul)  
+- [Silk and Soul requirements](/gameknowledge/silk-and-soul)  
 Completing True Ending means completing the Silk and Soul task, which has a rather complex set of requirements. The link above explains in more detail, the requirements of each of these points. But as a very basic explanation, you are required to : 
   - Collect Faydown Cloak
   - Have the flea caravan travel to Fleatopia

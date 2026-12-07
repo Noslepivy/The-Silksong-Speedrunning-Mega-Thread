@@ -4,7 +4,7 @@ title = 'Silksong Speedrunning Megathread'
 theme = 'LoveIt-Fork'
 
 [params] # Open Graph default embed image
-  images = ["/media/Icons/SMT-logo-white.png"]
+  images = ["/media/icons/SMT-logo-white-small.png"]
 
 [params.header.title]
   name= ""
@@ -32,42 +32,42 @@ theme = 'LoveIt-Fork'
     name = "- Any% Routes"
     identifier = "routes-any"
     parent = "routes"
-    url = "/Routes/Any/"
+    url = "/routes/any/"
     weight = 2
 
   [[menu.main]]
     name = "- True Ending Routes"
     identifier = "routes-true-ending"
     parent = "routes"
-    url = "/Routes/TERoutes/"
+    url = "/routes/te/"
     weight = 2
     
   [[menu.main]]
     name = "- Act 1 Routes"
     identifier = "routes-act-1"
     parent = "routes"
-    url = "/Routes/Act1/"
+    url = "/routes/act1/"
     weight = 3
 
   [[menu.main]]
     name = "- 100% Routes"
     identifier = "routes-100"
     parent = "routes"
-    url = "/Routes/100"
+    url = "/routes/100"
     weight = 4
     
   [[menu.main]]
     name = "- Low % Routes"
     identifier = "routes-low"
     parent = "routes"
-    url = "/routes/Low"
+    url = "/routes/low"
     weight = 5
 
   [[menu.main]]
     name = "- All Bosses Routes"
     identifier = "routes-all-bosses"
     parent = "routes"
-    url = "/Routes/All-Bosses"
+    url = "/routes/all-bosses"
     weight = 6
 
 [[menu.main]]
@@ -79,21 +79,21 @@ theme = 'LoveIt-Fork'
     name = "- Any% Skips"
     identifier = "skips-any"
     parent = "skips"
-    url = "/skips/Any/"
+    url = "/skips/any/"
     weight = 2
 
   [[menu.main]]
     name = "- True Ending Skips"
     identifier = "skips-true-ending"
     parent = "skips"
-    url = "/skips/TE/"
+    url = "/skips/te/"
     weight = 2
     
   [[menu.main]]
     name = "- Act 1 Skips"
     identifier = "skips-act-1"
     parent = "skips"
-    url = "/skips/Act1/"
+    url = "/skips/act1/"
     weight = 3
 
   [[menu.main]]
@@ -107,14 +107,14 @@ theme = 'LoveIt-Fork'
     name = "- Low % Skips"
     identifier = "skips-low"
     parent = "skips"
-    url = "/skips/Low"
+    url = "/skips/low"
     weight = 5
 
   [[menu.main]]
     name = "- All Bosses Skips"
     identifier = "skips-all-bosses"
     parent = "skips"
-    url = "/skips/All-Bosses"
+    url = "/skips/all-bosses"
     weight = 6
 
 [[menu.main]]
@@ -125,19 +125,19 @@ theme = 'LoveIt-Fork'
   [[menu.main]]
     name = "- Combat Tech"
     parent = "tech"
-    url = "/Tech/Combat"
+    url = "/tech/combat"
     weight = 1
 
   [[menu.main]]
     name = "- Movement Tech"
     parent = "tech"
-    url = "/Tech/Movement"
+    url = "/tech/movement"
     weight = 2
 
   [[menu.main]]
     name = "- Misc. Tech"
     parent = "tech"
-    url = "/Tech/Misc"
+    url = "/tech/misc"
     weight = 3
 
 [[menu.main]]
@@ -171,31 +171,31 @@ theme = 'LoveIt-Fork'
   [[menu.main]]
     name = "- The Mist"
     parent = "knowledge"
-    url = "/GameKnowledge/The-Mist"
+    url = "/gameknowledge/the-mist"
     weight = 1
   
   [[menu.main]]
     name = "- Maps"
     parent = "knowledge"
-    url = "/GameKnowledge/Maps"
+    url = "/gameknowledge/maps"
     weight = 2
 
   [[menu.main]]
     name = "- Silk and Soul"
     parent = "knowledge"
-    url = "/GameKnowledge/Silk-and-Soul"
+    url = "/gameknowledge/silk-and-soul"
     weight = 3
   
   [[menu.main]]
     name = "- Craw Summons"
     parent = "knowledge"
-    url = "/GameKnowledge/Craw-Summons"
+    url = "/gameknowledge/craw-summons"
     weight = 4
 
   [[menu.main]]
     name = "- Keybinds"
     parent = "knowledge"
-    url = "/GameKnowledge/Keybinds"
+    url = "/gameknowledge/keybinds"
     weight = 5
 
 [[menu.main]]
@@ -206,5 +206,5 @@ theme = 'LoveIt-Fork'
   [[menu.main]]
     name = "- Downpatching & ID's"
     parent = "guides"
-    url = "/Guides/Downpatching"
+    url = "/guides/downpatching"
     weight = 5

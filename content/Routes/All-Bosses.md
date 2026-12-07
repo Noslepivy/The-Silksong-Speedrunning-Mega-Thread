@@ -12,7 +12,7 @@ A collection of the All Bosses Routes, with an explanation of their differences,
 
 # All Act 1 Bosses (AA1B)
 ## [Golem's AA1B](https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8)
-The current fastest AA1B Route, that can be ran on any patch. You *may* want to consider running on 1.0.28891 in order to take advantage of [Mist juggling](/GameKnowledge/The-Mist/), *or* you can run on Later patches to take advantage of the needle upgrade cutscene skip (1.0.29242 and above), and different rosary routing like the 30 Lace elevator rosaries (1.0.29315 and above) noting that with these later patches you are not able to [juggle Mist](/GameKnowledge/The-Mist/) rooms.
+The current fastest AA1B Route, that can be ran on any patch. You *may* want to consider running on 1.0.28891 in order to take advantage of [Mist juggling](/gameknowledge/the-mist/), *or* you can run on Later patches to take advantage of the needle upgrade cutscene skip (1.0.29242 and above), and different rosary routing like the 30 Lace elevator rosaries (1.0.29315 and above) noting that with these later patches you are not able to [juggle Mist](/gameknowledge/the-mist/) rooms.
 {{< admonition type=abstract title="Golem AA1B resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-act-one-bosses)  
 [- Notes](https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8)  
@@ -31,7 +31,7 @@ Not as fast as the above route, however has the comfort of getting the Hunter Cr
 # All Act 2 Bosses (AA2B)
 ## [Bimmy AA2B Bells Route](https://app.milanote.com/1WqLzq1OjgWieW/hollow-knight-silksong-all-act-2-bosses?p=oak1wwOTG1W)
 Within this milanote, there's actually a few sets of routes. You'll see 4 cards, with the fastest being `Bells (Late N2)` but feel free to run the others, keeping in mind they may be slightly slower.  
-This route can be ran on both LP or downpatched. Typically people feel most comfortable running on 1.0.28891 to take of [juggling Mist rooms](/GameKnowledge/The-Mist/), grabbing [Needle Strike](https://hollowknight.wiki/w/Needle_Strike) to perform the [Whiteward elevator skip](/Skips/All-Bosses/#whiteward-elevator-lever-skip) and then using [Needle Strike](https://hollowknight.wiki/w/Needle_Strike) in combat.
+This route can be ran on both LP or downpatched. Typically people feel most comfortable running on 1.0.28891 to take of [juggling Mist rooms](/gameknowledge/the-mist/), grabbing [Needle Strike](https://hollowknight.wiki/w/Needle_Strike) to perform the [Whiteward elevator skip](/skips/all-bosses/#whiteward-elevator-lever-skip) and then using [Needle Strike](https://hollowknight.wiki/w/Needle_Strike) in combat.
 If you plan on running on later patches, to take advantage of the needle upgrade cutscene skip, or changed Silver Pins mechanics, keep in mind you would **NOT** want to pick up needle strike, and instead skip it, since you cannot perform the Whiteward elevator skip.
 The resources provided here will be with the `Bells (Late N2)` route in mind.
 {{< admonition type=abstract title="Bimmy Bells Resources" open=false >}}
@@ -51,7 +51,7 @@ Currently no IL packs exist for this route.
 
 # All Bosses (AB)
 ## [Zodiam's 891 Route](https://app.milanote.com/1VYas610p5qr0z/silksong-all-bosses-v12-patch-1028891?p=TfI2HEtmY7x)
-This is currently the most recommended route for running All Bosses. Ran on 1.0.28891 mainly to take advantage of [Voltvessel Pogos](/Tech/Movement/#voltvessel-pogos), which are not possible on later patches.
+This is currently the most recommended route for running All Bosses. Ran on 1.0.28891 mainly to take advantage of [Voltvessel Pogos](/tech/movement/#voltvessel-pogos), which are not possible on later patches.
 {{< admonition type=abstract title="Zodiam 891 Resources" open=false >}}
 [- Milanote (Notes)](https://app.milanote.com/1VYas610p5qr0z/silksong-all-bosses-v12-patch-1028891?p=TfI2HEtmY7x)  
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-bosses-zodiam)  

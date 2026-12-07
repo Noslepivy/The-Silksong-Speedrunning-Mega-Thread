@@ -15,38 +15,38 @@ description: A compendium of speedrunning explanations for Silksong speedrunning
 {{< index-grid >}}
 {{< index-card h1="Routes" >}}
 Notes, Savestates, Splits, and more.  
-[Any %](/Routes/Any) | [True Ending](/Routes/TE) | [100%](/Routes/100) | [Low %](/Routes/Low)  
-[Act 1](/Routes/Act1) | [All Bosses](/Routes/All-Bosses)
+[Any %](/routes/any) | [True Ending](/routes/te) | [100%](/routes/100) | [Low %](/routes/low)  
+[Act 1](/routes/act1) | [All Bosses](/routes/all-bosses)
 {{< /index-card >}}
 
 {{< index-card h1="Skips (WIP)" >}}
 Tutorials for shortcuts used in runs.  
-[Any %](/Skips/Any) | [True Ending](/Skips/TE) | [100%](/Skips/100) | [Low %](/Skips/Low)  
-[Act 1](/Skips/Act1) | [All Bosses](/Skips/All-Bosses)
+[Any %](/skips/any) | [True Ending](/skips/te) | [100%](/skips/100) | [Low %](/skips/low)  
+[Act 1](/skips/act1) | [All Bosses](/skips/all-bosses)
 {{< /index-card >}}
 
 {{< index-card h1="Tech" >}}
 Techniques used throughout runs.  
-[Combat tech](/Tech/Combat)  | [Movement tech](/Tech/Movement) | [Miscellaneous tech](/Tech/Misc)
+[Combat tech](/tech/combat)  | [Movement tech](/tech/movement) | [Miscellaneous tech](/tech/misc)
 {{< /index-card >}}
 
 {{< index-card h1="Glitches (WIP)" >}}
 Information on glitches that are used in runs.  
-[Minor Glitches](/Glitches/Minor) | [Major Glitches](/Glitches/Major) | [Bugs](/Glitches/Bugs)
+[Minor Glitches](/glitches/minor) | [Major Glitches](/glitches/major) | [Bugs](/glitches/bugs)
 {{< /index-card >}}
 
 {{< index-card h1="Game Knowledge" >}}
 Some basic resources for getting a better feel of the game.   
-[The Mist](/GameKnowledge/The-Mist) | [Maps](/GameKnowledge/Maps) | [Silk and Soul](/GameKnowledge/Silk-and-Soul) | [Craw Summons](/GameKnowledge/Craw-Summons) | [Popular Keybinds](/GameKnowledge/Keybinds)
+[The Mist](/gameknowledge/the-mist) | [Maps](/gameknowledge/maps) | [Silk and Soul](/gameknowledge/silk-and-soul) | [Craw Summons](/gameknowledge/craw-summons) | [Popular Keybinds](/gameknowledge/keybinds)
 {{< /index-card >}}
 
 {{< index-card h1="Guides" >}}
-[Downpatching Silksong + Manifest ID's](/Guides/Downpatching)  
+[Downpatching Silksong + Manifest ID's](/guides/downpatching)  
 [- An introductory video guide to speedrunning Silksong](https://www.youtube.com/watch?v=CYudtHjQmzQ)  
 
 {{< /index-card >}}
 
-{{< index-card h1="Glossary" link="/Glossary" >}}
+{{< index-card h1="Glossary" link="/glossary" >}}
 There is a search bar at the top of your screen to search for any terms throughout the site, including the fact that you can look at them in the above glossary! Additionally by using CTRL+F in the Glossary (Or on any page for that matter), you can search for keywords, and find relevant links.
 {{< /index-card >}}
 
