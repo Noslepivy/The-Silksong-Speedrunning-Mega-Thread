@@ -4,7 +4,7 @@ title = 'Silksong Speedrunning Megathread'
 theme = 'LoveIt-Fork'
 
 [params] # Open Graph default embed image
-  images = ["/media/icons/SMT-logo-white-small.png"]
+  images = ["/media/icons/smt-logo-white-small.png"]
 
 [params.header.title]
   name= ""
