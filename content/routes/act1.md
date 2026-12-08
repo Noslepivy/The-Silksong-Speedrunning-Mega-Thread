@@ -9,7 +9,7 @@ Most of these routes are performed on older versions of the game to take advanta
 
 > [!TIP] Downpatching
 > As a note - Downpatched routes are generally faster than Latest patch (LP) routes.  
-> You can learn how to downpatch your game with [on the downpatching page](/guides/downpatching).
+> You can learn how to downpatch your game [on the downpatching page](/guides/downpatching).
 # Judgement Routes
 Judgement was a category originally created for an [SRC Sponsored Challenge](https://www.speedrun.com/challenges/vd39zep5-silksong-silksong-judgement-speedrun-challenge) in October 2025 with cash prizes. With the category booming in popularity as a result of both the challenge, and Act 1 runs being submitted alongside Any% runs, Judgement got its own category board, which was later extended to also include the Sinner category.
 

@@ -8,7 +8,7 @@ A collection of the All Bosses Routes, with an explanation of their differences,
 
 > [!TIP] Downpatching
 > As a note - Downpatched routes are generally faster than Latest patch (LP) routes.  
-> You can learn how to downpatch your game with [on the downpatching page](/guides/downpatching).
+> You can learn how to downpatch your game [on the downpatching page](/guides/downpatching).
 
 # All Act 1 Bosses (AA1B)
 ## [Golem's AA1B](https://docs.google.com/document/d/1Nzk0IuUnTxfF_fWKozyHhh_zAtBB79OYSWqfKydPnf8)

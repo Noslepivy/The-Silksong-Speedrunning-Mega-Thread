@@ -7,7 +7,7 @@ A collection of True Ending routes, with an explanation of their differences, li
 {{< /style >}}
 > [!TIP] Downpatching
 > As a note - Downpatched routes are generally faster than Latest patch (LP) routes.  
-> You can learn how to downpatch your game with [on the downpatching page](/guides/downpatching).
+> You can learn how to downpatch your game [on the downpatching page](/guides/downpatching).
 
 # True Ending No Major Glitches
 ## True Ending 1.0.28891
