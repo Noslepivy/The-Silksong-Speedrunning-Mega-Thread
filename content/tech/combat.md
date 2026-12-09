@@ -74,7 +74,9 @@ Additionally people have said going neutral (not using any movement inputs) help
 {{< /image-gallery >}}
 
 ## Pogo Spears
-By pogo-ing an enemy, and instantly using Silkspear, you can cut off some of the animation. Not used as often, but useful for certain situations.
+By pogo-ing an enemy, and instantly using Silkspear, you can cut off some of the animation. Not used as often, but useful for certain situations.  
+To do a perfect pogo spear (one that doesn't gain height) you'll want to make sure you go completely neutral, do not press up, down, left or right as you spear.  
+It is a bit of a tight window to get it perfect, but the sooner you spear after the pogo, the less height you'll gain.
 {{< image-gallery summary="Show Video" >}}
 {{< image src="/media/gifs/combat-tech/pogo-spear.gif" title="Showcasing a pogo Spear in the Last Judge fight" caption="Pogo Spear with inputs" >}}
 {{< /image-gallery >}}
