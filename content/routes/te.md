@@ -48,8 +48,8 @@ This is generally a very good resource if you're looking for the best and fastes
 ROOMSOB is similar to COMSOB, but instead of having timings of an entire split, it's the best time the community has done for a single room during the TE routes.
 - [Comsob / Roomsob Thread](https://discord.com/channels/772964112908156938/1493319671414526106)  
 A discussion thread for COMSOB and ROOMSOB can be found within the discord.
-- [Flea Brew Usage List](https://pastebin.com/cmmC5TwG)
-- [TE Enemy Entries List](https://pastebin.com/rKA58fwJ)
+- [Flea Brew Usage List](https://rentry.co/edzgg9x5)
+- [TE 891 Enemy Entries List](https://rentry.co/nygdyyhb)
 - [Older Brew Timings Thread](https://discord.com/channels/772964112908156938/1470391028824674345)  
 A discussion thread for the best times to use Flea Brew throughout the run.
 - [Old defunct reroute thread](https://discord.com/channels/772964112908156938/1466529157918753000)  
