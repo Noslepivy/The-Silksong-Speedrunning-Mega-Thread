@@ -68,15 +68,14 @@ By using your spear to hit both an enemy and the wall behind it, you can cut off
 ## Dash attack Spear
 By [buffering](/glossary/?search=Buffering) a spear input out of a dash attack, you can skip some of the animation of spearing, perfect for combat everywhere.  
 This one can be difficult, as you need to have good spacing to the enemy you want to hit. Too close and you get sent flying upwards, too far away and your attack misses completely.  
-Additionally people have said going neutral (not using any movement inputs) helps to get this trick more consistent, as well as spamming the spear input repeatedly, rather than only pressing it once.  
+In order to not gain any height before your spear, be sure that you **do not hold up or down during your spear**, this causes the game to attempt to use a tool slot (even if you don't have a tool equipped) which will delay your spear. Additionally players find spamming the spear input repeatedly, rather than only pressing it once a little easier, however the input is buffer-able.  
 {{< image-gallery summary="Show Video" >}}
 {{< image src="/media/gifs/combat-tech/dash-attack-spear.gif" title="Using a Dash attack into a Spear, while fighting Lace 1" caption="Dash attack Spear with inputs" >}}
 {{< /image-gallery >}}
 
 ## Pogo Spears
 By pogo-ing an enemy, and instantly using Silkspear, you can cut off some of the animation. Not used as often, but useful for certain situations.  
-To do a perfect pogo spear (one that doesn't gain height) you'll want to make sure you go completely neutral, do not press up, down, left or right as you spear.  
-It is a bit of a tight window to get it perfect, but the sooner you spear after the pogo, the less height you'll gain.
+In order to not gain any height before your spear, be sure that you **do not hold up or down during your spear**, this causes the game to attempt to use a tool slot (even if you don't have a tool equipped) which will delay your spear. Additionally players find spamming the spear input repeatedly, rather than only pressing it once a little easier, however the input is buffer-able.  
 {{< image-gallery summary="Show Video" >}}
 {{< image src="/media/gifs/combat-tech/pogo-spear.gif" title="Showcasing a pogo Spear in the Last Judge fight" caption="Pogo Spear with inputs" >}}
 {{< /image-gallery >}}
