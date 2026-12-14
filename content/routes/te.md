@@ -21,15 +21,23 @@ It is ran on version 1.0.28891, mainly to take advantage of [Voltvessel Pogos](/
 No current guide, however the notes are very extensive, and you can always watch runs on [SRC](https://www.speedrun.com/silksong?h=true-ending-no-major-glitches&x=n2y0m18d-dloed1dn.qyzod221)  
 {{< /admonition >}}
 
-## True Ending LP
+## True Ending 1.0.30000
 Later patch True ending runs are typically slower, as they cannot do [Voltvessel Pogos](/tech/movementTech/#voltvessel-pogos) but prevent the need to downpatch your game.  
 This route is possible to do on all patches.
-{{< admonition type=abstract title="TE LP resources" open=false >}}
+{{< admonition type=abstract title="TE 30k resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=te)  
 [- Notes](https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-lp?p=Ug6mw9f6KRi)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.LP.Savestates.zip)  
 [- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.LP.Livesplit.IL.s.zip)  
 No current guide, however the notes are very extensive, and you can always watch runs on [SRC](https://www.speedrun.com/silksong?h=true-ending-no-major-glitches&x=n2y0m18d-dloed1dn.qyzod221)
+{{< /admonition >}}
+
+## True Ending SoS (1.1.xxxxx)
+With the excitement of the Sea of Sorrow DLC, many runners started running specifically with the DLC patches in mind. This meant running on 1.1.33339 (the DLC release patch) and onwards - removing tech such as volt pogos, changing the route drastically. These routes make use the DLC wishes to replace some of the slower base game wishes
+{{< admonition type=abstract title="TE SoS resources" open=false >}}
+Very few resources exist for now since it's incredibly new! but there is likely to be a board split for this new patch, and work in progress resources can be found in the milanote!
+[- Milanote (Notes)](https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-10-sea-of-whimsy?p=Ug6mw9f6KRi)  
+No current guide, however the notes are very extensive, and you can always watch runs on [SRC](https://www.speedrun.com/silksong?h=true-ending-no-major-glitches&x=n2y0m18d-dloed1dn.qyzod221)  
 {{< /admonition >}}
 
 # True Ending All Glitches
