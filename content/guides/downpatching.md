@@ -179,12 +179,28 @@ AKA "980"
 
 ### 1.0.30000 
 AKA "Patch 5" - Or "30k"  
-AKA Latest Patch. This is the currently live version on Steam.  
 [Wiki Patch Notes](https://hollowknight.wiki/w/Updates_(Silksong)#Patch_5)  
 [Team Cherry Blog Post](https://www.teamcherry.com.au/blog/silksong-patch-5) | [Steam Community Post](https://store.steampowered.com/news/app/1030300/view/528748148995130140)
 - Windows: `download_depot 1030300 1030301 4421626056705534276`
 - MacOS: `download_depot 1030300 1030302 4136280015582261500`
 - Linux: `download_depot 1030300 1030303 7921642076658611197`
+
+### 1.1.33339
+**Note that this patch is banned in fishing categories, due to the pity save-file cary-over bug.**
+AKA Sea of Sorrow Patch 1
+[Wiki Patch Notes](https://hollowknight.wiki/w/Updates_(Silksong)#Sea_of_Sorrow_Patch_1)
+[Team Cherry Blog Post](https://www.teamcherry.com.au/blog/sos-release) | [Team Cherry Patch Notes](https://www.teamcherry.com.au/blog/sos-patch1) | [Steam Community Post](https://store.steampowered.com/news/app/1030300/view/687524138834723321)
+- Windows: `download_depot 1030300 1030301 2689580834018581904`
+- MacOS: `download_depot 1030300 1030302 4451388734196514223`
+- Linux: `download_depot 1030300 1030303 2072692337956276794`
+
+### 1.1.33404
+AKA Latest Patch. This is the current live version on Steam.  
+[Wiki Patch Notes](https://hollowknight.wiki/w/Updates_(Silksong)#Sea_of_Sorrow_Patch_1)
+[Team Cherry Patch Notes](https://www.teamcherry.com.au/blog/sos-patch1) | [Steam Community Post](https://store.steampowered.com/news/app/1030300/view/679643473055319888)
+- Windows: `download_depot 1030300 1030301 4033735316305741010`
+- MacOS: `download_depot 1030300 1030302 3003384247926749078`
+- Linux: `download_depot 1030300 1030303 1575374219702122671`
 
 # Troubleshooting
 Steps you can take if downpatching isn't working for you one way or another.
