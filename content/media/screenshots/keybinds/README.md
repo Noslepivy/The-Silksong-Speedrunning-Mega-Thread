@@ -13,7 +13,12 @@
    - `Inv` is short for Inventory
    - `Jrnl` is short for Journal
    - `Chlng` is short for Challenge
-4. Unselect by clicking somewhere else before saving it as an image.
+4. Color the keys with `Key Color` in the `Properties` tab:
+   - Orange `#eb8521` for directional inputs `↑` `←` `↓` `→`
+   - Blue `#5ab4cc` for action inputs `Jump` `Attack` `Sprint` `Bind` `Hrpn` `Ndln` `Skill/Tool` `Chlng`
+   - Yellow `#fade71` for menu inputs `Inv` `Map` `Crest` `QMap` `Jrnl` `Tasks` `Pause`
+   - Green `#5ccc5a` for Overbind inputs
+5. Unselect by clicking somewhere else before saving it as an image.
 
 Save the layouts as `.json` files with the `Download` button -> `Download JSON`, and save them as `.png` files with the `Download` button -> `Download PNG`.
 
