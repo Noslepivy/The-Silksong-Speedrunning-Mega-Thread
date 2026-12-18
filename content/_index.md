@@ -21,8 +21,9 @@ Notes, Savestates, Splits, and more.
 
 {{< index-card h1="Skips (WIP)" >}}
 Tutorials for shortcuts used in runs.  
-[Any %](/skips/any) | [True Ending](/skips/te) | [100%](/skips/100) | [Low %](/skips/low)  
-[Act 1](/skips/act1) | [All Bosses](/skips/all-bosses)
+<!-- [Any %](/skips/any) | [True Ending](/skips/te) | [100%](/skips/100) | [Low %](/skips/low)  
+[Act 1](/skips/act1) | [All Bosses](/skips/all-bosses) -->
+⚠️ Currently this section is under construction ⚠️
 {{< /index-card >}}
 
 {{< index-card h1="Tech" >}}
@@ -32,7 +33,8 @@ Techniques used throughout runs.
 
 {{< index-card h1="Glitches (WIP)" >}}
 Information on glitches that are used in runs.  
-[Minor Glitches](/glitches/minor) | [Major Glitches](/glitches/major) | [Bugs](/glitches/bugs)
+<!-- [Minor Glitches](/glitches/minor) | [Major Glitches](/glitches/major) | [Bugs](/glitches/bugs) -->
+⚠️ Currently this section is under construction ⚠️
 {{< /index-card >}}
 
 {{< index-card h1="Game Knowledge" >}}

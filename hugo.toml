@@ -70,52 +70,52 @@ theme = 'LoveIt-Fork'
     url = "/routes/all-bosses"
     weight = 6
 
-[[menu.main]]
-  name = "Skips"
-  identifier = "skips"
-  weight = 3
-
-  [[menu.main]]
-    name = "- Any% Skips"
-    identifier = "skips-any"
-    parent = "skips"
-    url = "/skips/any/"
-    weight = 2
-
-  [[menu.main]]
-    name = "- True Ending Skips"
-    identifier = "skips-true-ending"
-    parent = "skips"
-    url = "/skips/te/"
-    weight = 2
-    
-  [[menu.main]]
-    name = "- Act 1 Skips"
-    identifier = "skips-act-1"
-    parent = "skips"
-    url = "/skips/act1/"
-    weight = 3
-
-  [[menu.main]]
-    name = "- 100% Skips"
-    identifier = "skips-100"
-    parent = "skips"
-    url = "/skips/100"
-    weight = 4
-    
-  [[menu.main]]
-    name = "- Low % Skips"
-    identifier = "skips-low"
-    parent = "skips"
-    url = "/skips/low"
-    weight = 5
-
-  [[menu.main]]
-    name = "- All Bosses Skips"
-    identifier = "skips-all-bosses"
-    parent = "skips"
-    url = "/skips/all-bosses"
-    weight = 6
+# [[menu.main]]
+#   name = "Skips"
+#   identifier = "skips"
+#   weight = 3
+# 
+#   [[menu.main]]
+#     name = "- Any% Skips"
+#     identifier = "skips-any"
+#     parent = "skips"
+#     url = "/skips/any/"
+#     weight = 2
+# 
+#   [[menu.main]]
+#     name = "- True Ending Skips"
+#     identifier = "skips-true-ending"
+#     parent = "skips"
+#     url = "/skips/te/"
+#     weight = 2
+#     
+#   [[menu.main]]
+#     name = "- Act 1 Skips"
+#     identifier = "skips-act-1"
+#     parent = "skips"
+#     url = "/skips/act1/"
+#     weight = 3
+# 
+#   [[menu.main]]
+#     name = "- 100% Skips"
+#     identifier = "skips-100"
+#     parent = "skips"
+#     url = "/skips/100"
+#     weight = 4
+#     
+#   [[menu.main]]
+#     name = "- Low % Skips"
+#     identifier = "skips-low"
+#     parent = "skips"
+#     url = "/skips/low"
+#     weight = 5
+# 
+#   [[menu.main]]
+#     name = "- All Bosses Skips"
+#     identifier = "skips-all-bosses"
+#     parent = "skips"
+#     url = "/skips/all-bosses"
+#     weight = 6
 
 [[menu.main]]
   name = "Tech"
@@ -140,28 +140,28 @@ theme = 'LoveIt-Fork'
     url = "/tech/misc"
     weight = 3
 
-[[menu.main]]
-  name = "Glitches"
-  identifier = "glitches"
-  weight = 6
-  
-  [[menu.main]]
-    name = "- Minor Glitches"
-    parent = "glitches"
-    url = "/glitches/minor"
-    weight = 1
-
-  [[menu.main]]
-    name = "- Major Glitches"
-    parent = "glitches"
-    url = "/glitches/major"
-    weight = 2
-
-  [[menu.main]]
-    name = "- Bugs"
-    parent = "glitches"
-    url = "/glitches/bugs"
-    weight = 3
+# [[menu.main]]
+#   name = "Glitches"
+#   identifier = "glitches"
+#   weight = 6
+#   
+#   [[menu.main]]
+#     name = "- Minor Glitches"
+#     parent = "glitches"
+#     url = "/glitches/minor"
+#     weight = 1
+# 
+#   [[menu.main]]
+#     name = "- Major Glitches"
+#     parent = "glitches"
+#     url = "/glitches/major"
+#     weight = 2
+# 
+#   [[menu.main]]
+#     name = "- Bugs"
+#     parent = "glitches"
+#     url = "/glitches/bugs"
+#     weight = 3
 
 [[menu.main]]
   name = "Game Knowledge"
