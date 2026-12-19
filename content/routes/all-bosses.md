@@ -77,7 +77,8 @@ Due to the nature of glitched categories being unpopular, there's not many resou
 
 # Required Boss List
 Bosses don't need to be killed in any particular order, but when running each category you should be aware of the bosses you are required to kill.  
-AA1B only needs to kill the listed Act 1 bosses, AA2B requires Act 1 and Act 2 bosses, and AB requires all three Acts' bosses.
+AA1B only needs to kill the listed Act 1 bosses, AA2B requires Act 1 and Act 2 bosses, and AB requires all three Acts' bosses. 
+Note that there is a split in 1.0 categories, and 1.1 categories - 1.0 categories obviously do not need to kill any of the bosses from 1.1+ (the Sea of Sorrow DLC patch) but 1.1 runs do need to kill these newer bosses.
 {{< index-grid columns=3 >}}
 {{< index-card open=false h2="Act 1" >}}
 - Moss Mother 1  
@@ -112,6 +113,14 @@ AA1B only needs to kill the listed Act 1 bosses, AA2B requires Act 1 and Act 2 b
 - Lace 2
 - Grand Mother Silk
 - Forebrothers Signis & Gron
+
+On 1.1+ Categories you also need
+- Plasmalax
+- Dreadclaw
+- Insatiable Abersham
+- Captain Blueblood 1
+- Captain Blueblood 2
+- Plasmidia
 {{< /index-card >}}
 {{< index-card open=false h2="Act 3" >}}
 - Bell Eater
@@ -131,9 +140,11 @@ AA1B only needs to kill the listed Act 1 bosses, AA2B requires Act 1 and Act 2 b
 - Lost Lace
 {{< /index-card >}}
 {{< /index-grid >}}
+
 # Boss Death Timings
 Bosses "die" at different times. Sometimes leaving an area, or quitting out too early can actually result in a boss not being dead.  
 Below are the conditions on when each boss dies.
+{{< index-grid >}}
 {{< index-card h2="Journal Entries" >}}
 Considered dead as soon as you receive the journal entry.
 - Last Judge (after she falls apart)
@@ -141,7 +152,13 @@ Considered dead as soon as you receive the journal entry.
 - Phantom (during loss of control before obtaining Cross Stitch)
 - Forebrothers Signis & Gron (shortly after final forebrother falls into the lava)
 {{< /index-card >}}
-{{< index-grid >}}
+{{< index-card h2="Old Heart Cutscenes" >}}
+Considered dead once their respective "defeated" cutscene plays.
+- Nyleth
+- Crust King Khann
+- Skarrsinger Karmelita
+- Clover Dancers
+{{< /index-card >}}
 {{< index-card h2="Silk Heart Collected" >}}
 Considered dead once you collect their relevant silk-heart.
 - Bell Beast
@@ -188,12 +205,8 @@ Garmond & Zaza,
 Shakra  
 Act 3 - Lost Garmond,
 Plasmified Zango,
-Crust King Khann,
-Skarrsinger Karmelita,
 Gurr the Outcast,
 Shrine Guardian Seth,
-Nyleth.
-Clover Dancers
 Watcher at the Edge
 {{< /index-card >}}
 {{< /index-grid >}}
