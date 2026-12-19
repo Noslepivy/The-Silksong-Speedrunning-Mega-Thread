@@ -18,7 +18,7 @@ Press the Win+R keys to open the run program, then type `steam://nav/console` or
 
 2) After opening the console you'll need three things, an app ID, depot ID and manifest ID. The first one is easy, Silksong's app ID is `1030300`. Depot IDs will vary depending on your system: for `Windows - 1030301`  
 However manifest ID's will vary depending on both the game version and system version of the game you're downloading.  
-A collection of depot and manifest ID's for each game version can be [found below](#manifest-ids) for convenience.  
+A collection of depot and manifest ID's for each game version can be [found below](#download-ids) for convenience.  
 Within the steam console you'll need to type : `download_depot appID depotID manifestID`  
 - For example if I want to download the Windows release of 1.0.28324 (aka release patch or RP) I would type :
 `download_depot 1030300 1030301 3229726349000518284`
@@ -41,7 +41,7 @@ Or, navigating to the terminal (Cmd+Space, then searching for Terminal) and typi
 
 2) After opening the console you'll need three things, an app ID, depot ID and manifest ID. The first one is easy, Silksong's app ID is `1030300`. Depot IDs will vary depending on your system: for `Mac - 1030302`  
 However manifest ID's will vary depending on both the game version and system version of the game you're downloading.  
-A collection of depot and manifest ID's for each game version can be [found below](#manifest-ids) for convenience.  
+A collection of depot and manifest ID's for each game version can be [found below](#download-ids) for convenience.  
 Within the steam console you'll need to type : `download_depot appID depotID manifestID`
 - For example if I want to download the Mac release of 1.0.28324 (aka release patch or RP) I would type :
 `download_depot 1030300 1030302 1365730835793684614`
@@ -64,7 +64,7 @@ Alternatively you can try `steam -console` or `steam -dev`
 
 2) After opening the console you'll need three things, an app ID, depot ID and manifest ID. The first one is easy, Silksong's app ID is `1030300`. Depot IDs will vary depending on your system: for `Linux - 1030303`  
 However manifest ID's will vary depending on both the game version and system version of the game you're downloading.  
-A collection of depot and manifest ID's for each game version can be [found below](#manifest-ids) for convenience.  
+A collection of depot and manifest ID's for each game version can be [found below](#download-ids) for convenience.  
 Within the steam console you'll need to type : `download_depot appID depotID manifestID`
 - For example if I want to download the Linux release of 1.0.28324 (aka release patch or RP) I would type :
 `download_depot 1030300 1030303 8384590172287463475`
