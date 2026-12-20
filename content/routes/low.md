@@ -80,7 +80,7 @@ Overall resulting in AT LEAST 7% (8% on 1.0.28891 and later) compared to the 5% 
 ## Cloakless Widow
 This is the most optimal route for Low%. It makes use of the patch 1.0.30000 change to cloakless walljumps having the same leniency as a cloak walljump, allowing players to complete the Widow memory sequence without Drifters Cloak. Opting to get it much later, and saving time in movement.
 {{< admonition type=abstract title="Cloakless Widow resources" open=false >}}
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=low-cloakless-widow)
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=low)
 [- Notes Page](/routes/low-notes/cloakless-widow)
 [- Downloadable Note .md](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Notes/low-cloakless-widow-30k.md)
 \- You can watch the current [World Record here](https://www.speedrun.com/silksong/runs/m3802pwy) as reference
@@ -89,7 +89,7 @@ This is the most optimal route for Low%. It makes use of the patch 1.0.30000 cha
 ## Cloak Widow
 An older route, that is slightly more lenient, making the Widow memory platforming section a little easier, but overall around 2 minutes slower than the above route.
 {{< admonition type=abstract title="Cloak Widow resources" open=false >}}
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=low)
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=low-early-cloak)
 [- Notes](https://docs.google.com/document/d/1mwzi3iZh_tu0_E4a9ldDLk4e7XvYJrVvIaOJA1i_EJk)
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/Low.Cloak.Widow.Savestates.zip)
 {{< /admonition >}}
