@@ -15,7 +15,7 @@ you don't miss any rosaries you don't need to.
 
 ## Bone Bottom Simple Key
  You are going to be collecting the remaining rosaries to buy the key, here's a map with the important names and locations:
- ![Rosary Route Locations](rosary_route_locations.png)
+ https://silksong-megathread.fyi/media/screenshots/notes/low/rosary-route-locations.png
 
 - Kill all the enemies in the top room (+36) and grab the stray rosaries at the top (+17) [183]
 - Grab the stray rosaries in the bottom room (+16) and kill the 3 pilgrims in your way to shakra bench (+15) [214]

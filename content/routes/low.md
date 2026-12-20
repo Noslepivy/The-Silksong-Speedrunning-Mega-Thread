@@ -82,7 +82,7 @@ This is the most optimal route for Low%. It makes use of the patch 1.0.30000 cha
 {{< admonition type=abstract title="Cloakless Widow resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=low-cloakless-widow)  
 [- Notes Page](/routes/low-notes/cloakless-widow)  
-[- Downloadable Note .md](/)  
+[- Downloadable Note .md](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Notes/low-cloakless-widow-30k.md)  
 \- You can watch the current [World Record here](https://www.speedrun.com/silksong/runs/m3802pwy) as reference  
 \- You can see the [COMSOB Splits Here](https://docs.google.com/spreadsheets/d/1VOfmmYpoLeAgdwi3k9CmCxJAPYk3-bvNQb1vHiAwELw/edit?gid=1497511412#gid=1497511412) for optimal movement
 {{< /admonition >}}
