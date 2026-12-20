@@ -48,7 +48,7 @@ And finally 1% For [Everbloom](https://hollowknight.wiki/w/Everbloom)
 
 # Low %
 Aiming to finish the game as fast as possible, while ending with as few % as possible.
-Typically downpatched routes are faster than LP. But interestingly, Low% has the reverse situation - As of 1.0.30000, walljumps without Drifters Cloak were significantly changed to be more lenient, as you can walljump from further away. In patches beforehand, not having drifters Cloak meant you had to be perfectly touching every wall before you could walljump, where Drifters Cloak gave a unique property of being able to jump from walls without touching them (as a "leniency" feature to distinguish a wall jump input from a Cloak input for players to get a better game feel). But now these "lenient" wall jumps are do-able **without** Cloak. This meant that on Later Patches the Widow memory platforming sequence was able to be completed without Drifters Cloak, where it was previously required, making for a significantly faster re-route getting cloak much later.
+Typically downpatched routes are faster than LP. But interestingly, Low% has the reverse situation - As of 1.0.30000, walljumps without Drifters Cloak were significantly changed to be more lenient, as you can walljump from further away. In patches beforehand, not having Drifters Cloak meant you had to be perfectly touching every wall before you could walljump, where Drifters Cloak gave a unique property of being able to jump from walls without touching them (as a "leniency" feature to distinguish a wall jump input from a Cloak input for players to get a better game feel). But now these "lenient" wall jumps are do-able **without** Cloak. This meant that on Later Patches the Widow memory platforming sequence was able to be completed without Drifters Cloak, where it was previously required, making for a significantly faster re-route getting cloak much later.
 
 {{< index-card h2="Percent Rundown" >}}
 Low % collects only 5% throughout the run - 
@@ -77,14 +77,16 @@ For the movement in Mount Fay.
 Overall resulting in AT LEAST 7% (8% on 1.0.28891 and later) compared to the 5% route without Act 1 Wings.
 {{< /admonition >}}
 
-## [Cloakless Widow]()
-This is the most optimal route for Low%. *Unfortunately* not many resources have been made for it just yet, feel free to contribute if you make any!  
+## Cloakless Widow
+This is the most optimal route for Low%. It makes use of the patch 1.0.30000 change to cloakless walljumps having the same leniency as a cloak walljump, allowing players to complete the Widow memory sequence without Drifters Cloak. Opting to get it much later, and saving time in movement.
 {{< admonition type=abstract title="Cloakless Widow resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=low-cloakless-widow)  
+[- Notes Page](/routes/low-notes/cloakless-widow)  
+[- Downloadable Note .md](/)  
 \- You can watch the current [World Record here](https://www.speedrun.com/silksong/runs/m3802pwy) as reference  
 \- You can see the [COMSOB Splits Here](https://docs.google.com/spreadsheets/d/1VOfmmYpoLeAgdwi3k9CmCxJAPYk3-bvNQb1vHiAwELw/edit?gid=1497511412#gid=1497511412) for optimal movement
 {{< /admonition >}}
-## [Cloak Widow](https://docs.google.com/document/d/1mwzi3iZh_tu0_E4a9ldDLk4e7XvYJrVvIaOJA1i_EJk)
+## Cloak Widow
 An older route, that is slightly more lenient, making the Widow memory platforming section a little easier, but overall around 2 minutes slower than the above route.  
 {{< admonition type=abstract title="Cloak Widow resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=low)  

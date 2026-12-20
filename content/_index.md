@@ -102,6 +102,7 @@ I apologise if I miss anyone, keeping track of this is harder than I thought!
   {{< person "https://www.youtube.com/@bimmy_123" Bimmy "Route Notes and resources" >}}
   {{< person "" IronRose "Mist resources" >}}
   {{< person "https://www.twitch.tv/zoph__" Zoph "Mist Vercel quiz" >}}
+  {{< person "https://www.twitch.tv/fallenturtlle" Fallen "If you see a strat, there's a good chance she found it" >}}
   {{< person "https://www.twitch.tv/mattstrats1" MattStrats "Route notes and resources" >}}
   {{< person "" danylloo "Mist Anki deck" >}}
   {{< person "https://www.twitch.tv/magmabob" Magma "Route resources, and Overbind" >}}
