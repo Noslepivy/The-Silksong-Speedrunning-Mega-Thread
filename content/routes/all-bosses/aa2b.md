@@ -12,7 +12,7 @@ Resources and information for All Act 2 Bosses running.
 > As a note - Downpatched routes are generally faster than Later patch (LP) routes.  
 > You can learn how to downpatch your game [on the downpatching page](/guides/downpatching).
 
-# No major glitcches
+# No major glitches
 ## Bimmy AA2B Bells Route
 Within this milanote, there's actually a few sets of routes. You'll see 4 cards, with the fastest being `Bells (Late N2)` but feel free to run the others, keeping in mind they may be slightly slower.  
 This route can be ran on both 30k (1.0.30000) or downpatched. Typically people feel most comfortable running on 1.0.28891 to take of [juggling Mist rooms](/gameknowledge/the-mist/), grabbing [Needle Strike](https://hollowknight.wiki/w/Needle_Strike) to perform the [Whiteward elevator skip](/skips/all-bosses/#whiteward-elevator-lever-skip) and then using [Needle Strike](https://hollowknight.wiki/w/Needle_Strike) in combat.

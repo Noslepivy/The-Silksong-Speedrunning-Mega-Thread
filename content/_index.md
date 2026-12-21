@@ -90,6 +90,7 @@ I apologise if I miss anyone, keeping track of this is harder than I thought!
   {{< person "https://www.twitch.tv/travage_" tRavage "Route notes and resources" >}}
   {{< person "https://www.youtube.com/@Indiesfureva" HollowLeti "Route notes and resources" >}}
   {{< person "https://www.twitch.tv/blob_by_" blob "Route notes and resources" >}}
+  {{< person "https://www.twitch.tv/odanltv" odanl "Route notes and resources" >}}
   {{< person "https://www.twitch.tv/lunia_x" Lunia "Route notes, Rosary sheet, and resources" >}}
   {{< person "https://github.com/maybe-Silver" maybeSilver "Various grammar corrections, route notes and resources" >}}
   {{< person "https://github.com/jakobhellermann" Jakob-Hellermann "Providing various tooling and resources" >}}

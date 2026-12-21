@@ -34,8 +34,8 @@ Made for 30k (1.0.30000) but partially outdated.
 [- Mattstrats 891 AB](https://app.milanote.com/1VHsXX12I0A9ei/silksong-all-bosses-route-v3-miega-outdated-btw?p=gYq4kmb6BNH)
 
 # No major glitches 1.1
-## blob's Sea of Sorrow AB
-The first official route made for AB 1.1 to include the new Sea of Sorrow content and bosses. Due to how new SoS is, these notes could be subject to change, and not many concrete resources exist for 1.1 categories just yet! 
+## Sea of Sorrow AB
+The first official route made for AB 1.1 to include the new Sea of Sorrow content and bosses. Due to how new SoS is, these notes could be subject to change, and not many concrete resources exist for 1.1 categories just yet! A joint effort from {{< person "https://www.twitch.tv/blob_by_" blob "Route notes and resources" >}}, {{< person "https://www.twitch.tv/odanltv" odanl "Route notes and resources" >}}, and {{< person "https://www.twitch.tv/zodiam_" Zodiam "Route notes and resources" >}}
 {{< admonition type=abstract title="Sea of Sorrow AB Resources" open=false >}}  
 [- Notes](https://app.milanote.com/1XDkHb123b8R5s?p=ypEt8JyV8tX)
 {{< /admonition >}}
