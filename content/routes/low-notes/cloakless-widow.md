@@ -6,7 +6,8 @@ lightgallery: true
 
 **[⇐ Return to Low% Routes page](/routes/low)**
 
-\- You can download a copy of the raw notes [here](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Notes/low-cloakless-widow-30k.md)
+You can download a copy of the raw notes [here](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Notes/low-cloakless-widow-30k.md)  
+Notes made by {{< person "https://www.youtube.com/@74v13r" 74v13r "Low% Route notes and resources" >}}
 
 ## Moss Mother Exit
   - Go through Moss Grotto and pick up the frayed rosary string

@@ -22,6 +22,10 @@ Cloakless routes are ran on Release Patch (1.0.28324) in order to take advantage
 Technically, *yes* you can do a cloakless run on later patches by using the Reaper Crest pogo and/or Flea Brew stalling at the [Underworks cloakless walljump](/skips/sny/#underworks-cloakless-walljump), or performing multiple glitches to skip it entirely. However, it is slow to collect reapers crest, incredibly difficult to stall only using flea brew, and naturally glitched runs make use of more than enough tech, never worrying about cloak. Making cloakless runs almost irrelevant on later patches, being faster / more efficient on Release Patch.
 {{< /admonition>}}
 
+{{< admonition type=question title="But why don't we get Barbed Bracelet?" open=false >}}
+A question commonly asked, under the assumption that Barbed Bracelet doing more damage simply makes the run faster. For mist routes, Barbed Bracelet is quite a quick pickup, it's not too far off the path from the usual route, and there's plenty of close benches you can use to equip it, meaning there's not too much time-loss to get it. However as just said, there *is* time-loss in order to obtain and equip it, and since barbed only increases nail damage by 25%, it simply does not save much time for fights in high level (optimal) combat. It could *potentially* save time for someone with exceptionally slow combat, but even still is not recommended as is it punishing, can build bad combat habits, and is still estimated to be slower in most cases. If you're a beginner looking for a damage increase to help with combat, getting a second needle upgrade is usually more recommended (although again, slower at a high level) and if you're a high level player, you simply won't save time using Barbed Bracelet.  
+{{< /admonition>}}
+
 ## Key route
 Key route is fastest of all any% NMG routes (~90-120 seconds faster than LP bell route as reference), gets 500 rosaries during the movement to and from bell beast, to buy a simple key in Bone Bottom, then goes through Wormways to get to Shellwood.
 {{< admonition type=abstract title="Key route resources" open=false >}}
@@ -59,8 +63,8 @@ Additionally the bell route may take advantage of the tool [Sawtooth Circlet](ht
 ## Mist route (with cloak)
 - Can be ran on any patch, but you may want to run on 1.0.28891 or lower to take advantage of mist juggling, or later patches (1.0.29242) to take advantage of the nail upgrade cutscene skip.
 
-This was the original any% route when speedrunning first started; multiple routes could be considered "The Mist route" as they go through Sinner's Road for The Mist, and fight Phantom to enter act 2. Specifically, a mist route with cloak is slower than the about bell route and has the difficulty of The Mist itself, which can be quite punishing and can lead to random time loss, but doesn't have any difficult skips. Picking up and using Barbed Bracelet is *potentially* faster for mist route, but is even more punishing, and is still estimated to be slower than bell route. This route is good however if you don't like doing the bells route skips, you particularly like The Mist/Phantom, or want to practice for a cloakless run.
-{{< admonition type=abstract title="Bell route resources" open=false >}}
+This was the original any% route when speedrunning first started; multiple routes could be considered "The Mist route" as they go through Sinner's Road for The Mist, and fight Phantom to enter act 2. Specifically, a mist route with cloak is slower than the above bell route and has the difficulty of The Mist itself, which can be quite punishing and can lead to random time loss, but doesn't have any difficult skips. This route is good however if you don't like doing the bells route skips, you particularly like The Mist/Phantom, or want to practice for a cloakless run.
+{{< admonition type=abstract title="Cloak Mist resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=any-mist)  
 [- Notes](https://docs.google.com/document/d/1OwFO5OSDMIZWn24Jm6f14QtfF7145Aom5T-exSffINI/edit?tab=t.0#heading=h.umnydksznp6v)  
 [- Mist guide and resources Page](/gameknowledge/the-mist)  

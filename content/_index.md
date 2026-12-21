@@ -89,7 +89,7 @@ I apologise if I miss anyone, keeping track of this is harder than I thought!
   {{< person "https://www.twitch.tv/blakwolf_" Blakwolf "Route notes and resources" >}}
   {{< person "https://www.twitch.tv/travage_" tRavage "Route notes and resources" >}}
   {{< person "https://www.youtube.com/@Indiesfureva" HollowLeti "Route notes and resources" >}}
-  {{< person "https://www.twitch.tv/blob_by_" blob_by_ "Route notes and resources" >}}
+  {{< person "https://www.twitch.tv/blob_by_" blob "Route notes and resources" >}}
   {{< person "https://www.twitch.tv/lunia_x" Lunia "Route notes, Rosary sheet, and resources" >}}
   {{< person "https://github.com/maybe-Silver" maybeSilver "Various grammar corrections, route notes and resources" >}}
   {{< person "https://github.com/jakobhellermann" Jakob-Hellermann "Providing various tooling and resources" >}}
@@ -110,7 +110,7 @@ I apologise if I miss anyone, keeping track of this is harder than I thought!
   {{< person "https://mapgenie.io/hollow-knight-silksong/maps/pharloom" MagGenie "Interactive Silksong Map" >}}
   {{< person "https://www.twitch.tv/catpointerexception" Coffee_Cat "Silksong Room Code Map" >}}
   {{< person "https://www.youtube.com/@bluerednotpurple" BlueRed "Route notes and Mt. Fay resources" >}}
-  {{< person "" 74v13r "Low% Route notes and resources" >}}
+  {{< person "https://www.youtube.com/@74v13r" 74v13r "Low% Route notes and resources" >}}
   {{< person "" Lesseron "Low% Route notes and resources" >}}
   {{< person "https://www.twitch.tv/everettm_" EverettM "Low% Route notes and resources" >}}
   {{< person "" FlyingHippoCamp "Low% Route notes and resources" >}}
