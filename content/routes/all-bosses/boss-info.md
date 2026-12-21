@@ -140,7 +140,7 @@ Watcher at the Edge
 {{< /index-grid >}}
 {{< index-card h2="Sea of Sorrow (1.1+) Bosses" >}}
 Update on death timings of 1.1 (Sea of Sorrow) Bosses
-- Plasmalax - After leaving the Gamorga via the submarine
+- Plasmalax - After leaving Gamorga via the submarine
 - Captain Blueblood 1 - When the game saves shortly after finishing the dialogue with Blueblood
 - Captain Blueblood 2 - After Hornet has bound the Seafarers Crest evolution
 - Dreadclaw - After the arena door opens
