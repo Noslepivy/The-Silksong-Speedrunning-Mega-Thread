@@ -15,6 +15,7 @@ This is the current fastest route for TE.
 It is ran on version 1.0.28891, mainly to take advantage of [Voltvessel Pogos](/tech/movement/#voltvessel-pogos) which are not possible in later patches.
 {{< admonition type=abstract title="TE 891 resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=te-891)  
+[- 891 Notes Page](/routes/te-notes/891-te) (With enemy entries, and brew usage in the related pages section)  
 [- Milanote (Notes)](https://app.milanote.com/1X4gnD1wu2Ks9O/silksong-true-ending-patch-1028891?p=Ug6mw9f6KRi)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.891.Savestates.zip)  
 [- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.891.LiveSplit.IL.s.zip)  
@@ -57,8 +58,6 @@ This is generally a very good resource if you're looking for the best and fastes
 ROOMSOB is similar to COMSOB, but instead of having timings of an entire split, it's the best time the community has done for a single room during the TE routes.
 - [Comsob / Roomsob Thread](https://discord.com/channels/772964112908156938/1493319671414526106)  
 A discussion thread for COMSOB and ROOMSOB can be found within the discord.
-- [Flea Brew Usage List](https://rentry.co/edzgg9x5)
-- [TE 891 Enemy Entries List](https://rentry.co/nygdyyhb)
 - [Older Brew Timings Thread](https://discord.com/channels/772964112908156938/1470391028824674345)  
 A discussion thread for the best times to use Flea Brew throughout the run.
 - [Old defunct reroute thread](https://discord.com/channels/772964112908156938/1466529157918753000)  

@@ -3,7 +3,6 @@ title: Sawtooth 1.1 True Ending Notes
 description: Route notes for the Sawtooth route of True Ending utilising Sea of Sorrow wishes, ran on patch 1.1+
 toc:
   auto: true
-siblings: SoS TE
 ---
 **[⇐ Return to True Ending Routes page](/routes/te)**
 
@@ -31,6 +30,7 @@ Based on the [Milanote](https://app.milanote.com/1WbEZ11uqkHtUz/p=Ug6mw9f6KRi) b
 ### The Marrow
 - Beastfly Pogo and kill a Skull Scuttler {{< colour "darkorange" >}}_(3)_{{< /colour >}}
 - Kill Moss Pilgrims for Rosaries {{< colour "crimson" >}}**(25/30)**{{< /colour >}} {{< colour "darkorange" >}}_(4)_{{< /colour >}}
+- Open shortcut towards choral commandment (pick up is later)
 - Bind Silkspear
 - Free Bell Beast {{< colour "darkorange" >}}_(5)_{{< /colour >}}
 - **_DO NOT_** flick lever after Marrow Bellshrine

@@ -442,3 +442,5 @@ BC and travel to Deep Docks
 head to and take the diving bell into the Abyss   
 Go to Last Dive   
 Defeat Lost Lace, GG
+---
+**[⇐ Return to True Ending Routes page](/routes/te)**
