@@ -133,7 +133,7 @@ This patch has 2 versions, the ones above have a newer Unity version which makes
 - Linux: same as above
 
 ### 1.0.28891 
-AKA "Patch 3" - Or "891"
+AKA "Patch 3" - Or "891"  
 [Wiki Patch Notes](https://hollowknight.wiki/w/Updates_(Silksong)#Patch_3)  
 [Team Cherry Blog Post](https://www.teamcherry.com.au/blog/silksong-patch-3) | [Steam Community Post](https://store.steampowered.com/news/app/1030300/view/503964399479816737)
 - Windows: `download_depot 1030300 1030301 3690203822520536668`
@@ -141,7 +141,7 @@ AKA "Patch 3" - Or "891"
 - Linux: `download_depot 1030300 1030303 5954103139200615141`
 
 ### 1.0.29242 
-AKA "Patch 4" - Or "242"
+AKA "Patch 4" - Or "242"  
 [Wiki Patch Notes](https://hollowknight.wiki/w/Updates_(Silksong)#Patch_4)  
 [Team Cherry Blog Post](https://www.teamcherry.com.au/blog/silksong-patch-4) | [Steam Community Post](https://store.steampowered.com/news/app/1030300/view/595164831678464450)
 - Windows: `download_depot 1030300 1030301 426651197780377263`
