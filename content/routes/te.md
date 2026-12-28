@@ -24,7 +24,7 @@ No current guide, however the notes are very extensive, and you can always watch
 ## True Ending 1.0.30000
 This later patch True ending run is slower than the above route, as it cannot do [Voltvessel Pogos](/tech/movementTech/#voltvessel-pogos). But can be slightly easier due to that restriction, while benefiting from some timesaves 891 cannot (such as skipping needle upgrade cutscenes).  
 {{< admonition type=abstract title="TE 30k resources" open=false >}}
-[- Splits] awaiting HKSM update  
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=te-30k)  
 [- Notes Page](../te-notes/30k-te)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.30k.Savestates.zip)  
 [- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.30k.Livesplit.IL.s.zip)  
