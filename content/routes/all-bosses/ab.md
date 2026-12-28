@@ -17,7 +17,7 @@ Resources and information for All Bosses running.
 This is currently the most recommended route for running All Bosses. Ran on 1.0.28891 mainly to take advantage of [Voltvessel Pogos](/tech/movement/#voltvessel-pogos), which are not possible on later patches.
 {{< admonition type=abstract title="Zodiam 891 Resources" open=false >}}
 [- Milanote (Notes)](https://app.milanote.com/1VYas610p5qr0z/silksong-all-bosses-v12-patch-1028891?p=TfI2HEtmY7x)  
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-bosses-zodiam)  
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-bosses-10-891)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/AB.891.Savestates.zip)  
 [- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/AB.891.LiveSplit.IL.s.zip)
 {{< /admonition >}}
@@ -25,7 +25,7 @@ This is currently the most recommended route for running All Bosses. Ran on 1.0.
 ## blob's 30k Mist Route
 Made for 30k (1.0.30000) but partially outdated.
 {{< admonition type=abstract title="30k Mist Resources" open=false >}}  
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-bosses-mist)  
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-bosses-10)  
 [- Milanote (notes)](https://app.milanote.com/1VQX1L1C8nMs0q/mist-ab?p=R1lE2KGJH9w)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/AB.LP.Mist.Savestates.zip)
 {{< /admonition >}}

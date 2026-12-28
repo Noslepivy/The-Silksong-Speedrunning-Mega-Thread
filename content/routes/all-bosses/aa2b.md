@@ -19,7 +19,7 @@ This route can be ran on both 30k (1.0.30000) or downpatched. Typically people f
 If you plan on running on later patches, to take advantage of the needle upgrade cutscene skip, or changed Silver Pins mechanics, keep in mind you would **NOT** want to pick up needle strike, and instead skip it, since you cannot perform the Whiteward elevator skip.
 The resources provided here will be with the `Bells (Late N2)` route in mind.
 {{< admonition type=abstract title="Bimmy Bells Resources" open=false >}}
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-act-two-bosses)  
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-act-two-bosses-10)  
 [- Notes](https://app.milanote.com/1WqLzq1OjgWieW/hollow-knight-silksong-all-act-2-bosses?p=oak1wwOTG1W)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/AA2B.Bells.Late.N2.Savestates.zip) (not accurate to comsob, but still a useful set of states for practice)  
 Currently no IL packs exist for this route.
@@ -28,7 +28,7 @@ Currently no IL packs exist for this route.
 ## blob's AA2B Mist route
 An alternate route ran on 1.0.28891 which travels through the Mist earlier
 {{< admonition type=abstract title="blob's Mist Resources" open=false >}}
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-act-two-bosses-mist)  
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-act-two-bosses-10-mist)  
 [- Notes](https://app.milanote.com/1WsjCN1URPpAeA/aa2b-mist?p=dP2BnE8pNA6)  
 [- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/AA2B.Mist.Savestates.zip)  
 Currently no IL packs exist for this route.
