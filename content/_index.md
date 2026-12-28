@@ -92,6 +92,7 @@ I apologise if I miss anyone, keeping track of this is harder than I thought!
   {{< person "https://www.twitch.tv/blob_by_" blob "Route notes and resources" >}}
   {{< person "https://www.twitch.tv/odanltv" odanl "Route notes and resources" >}}
   {{< person "https://www.twitch.tv/lunia_x" Lunia "Route notes, Rosary sheet, and resources" >}}
+  {{< person "https://www.twitch.tv/zoezkb" Zoe "Route notes, and resources" >}}
   {{< person "https://github.com/maybe-Silver" maybeSilver "Various grammar corrections, route notes and resources" >}}
   {{< person "https://github.com/jakobhellermann" Jakob-Hellermann "Providing various tooling and resources" >}}
   {{< person "https://www.twitch.tv/zoltorion" Zoltorion "Route notes and resources" >}}
@@ -115,6 +116,8 @@ I apologise if I miss anyone, keeping track of this is harder than I thought!
   {{< person "" Lesseron "Low% Route notes and resources" >}}
   {{< person "https://www.twitch.tv/everettm_" EverettM "Low% Route notes and resources" >}}
   {{< person "" FlyingHippoCamp "Low% Route notes and resources" >}}
+  {{< person "https://www.twitch.tv/xcutepuppy_" CutePuppy "Route notes and resources" >}}
+  {{< person "https://www.twitch.tv/dasterdly" Dasterdly "Route notes and resources" >}}
   {{< person "https://hollowknight.wiki/w/Hollow_Knight_Wiki" Hollow-Knight-Silksong-Wiki "Game knowledge resources, and image references" >}}
-  
+
 <!-- - {{< person "Link" Name "Hover" >}} -->

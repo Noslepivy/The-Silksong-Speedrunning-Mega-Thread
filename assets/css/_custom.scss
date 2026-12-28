@@ -172,3 +172,8 @@
 body[theme="dark"] .home .home-profile::before {
   background-image: url("/media/icons/smt-logo-white.svg");
 }
+
+.single .content .colour-shortcode b,
+.single .content .colour-shortcode strong {
+  color: inherit !important;
+}

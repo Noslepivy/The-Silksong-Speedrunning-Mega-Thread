@@ -1,6 +1,6 @@
 ---
 title: True Ending Routes
-description: A collection of True Ending routes and resources, links to their splits and notes, and downloads for savestates and LiveSplit IL's if available. 
+description: A collection of True Ending routes and resources, links to their splits and notes, and downloads for savestates and LiveSplit IL's if available.
 ---
 {{< style "text-align:center" >}}
 A collection of True Ending routes, with an explanation of their differences, links to their splits and notes, and downloads for savestates and LiveSplit IL's if available. 
@@ -22,22 +22,23 @@ No current guide, however the notes are very extensive, and you can always watch
 {{< /admonition >}}
 
 ## True Ending 1.0.30000
-Later patch True ending runs are typically slower, as they cannot do [Voltvessel Pogos](/tech/movementTech/#voltvessel-pogos) but prevent the need to downpatch your game.  
-This route is possible to do on all patches.
+This later patch True ending run is slower than the above route, as it cannot do [Voltvessel Pogos](/tech/movementTech/#voltvessel-pogos). But can be slightly easier due to that restriction, while benefiting from some timesaves 891 cannot (such as skipping needle upgrade cutscenes).  
 {{< admonition type=abstract title="TE 30k resources" open=false >}}
-[- Splits](https://hksplitmaker.com/?game=silksong&builtin=te)  
-[- Notes](https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-lp?p=Ug6mw9f6KRi)  
-[- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.LP.Savestates.zip)  
-[- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.LP.Livesplit.IL.s.zip)  
-No current guide, however the notes are very extensive, and you can always watch runs on [SRC](https://www.speedrun.com/silksong?h=true-ending-no-major-glitches&x=n2y0m18d-dloed1dn.qyzod221)
+[- Splits] awaiting HKSM update  
+[- Notes Page](../te-notes/30k-te)  
+[- Savestates](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.30k.Savestates.zip)  
+[- LiveSplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.30k.Livesplit.IL.s.zip)  
 {{< /admonition >}}
 
-## True Ending SoS (1.1.xxxxx)
-With the excitement of the Sea of Sorrow DLC, many runners started running specifically with the DLC patches in mind. This meant running on 1.1.33339 (the DLC release patch) and onwards - removing tech such as volt pogos, changing the route drastically. These routes make use the DLC wishes to replace some of the slower base game wishes
+## True Ending SoS (1.1+)
+With the excitement of the Sea of Sorrow DLC, many runners started running specifically with the DLC patches in mind. This meant running on 1.1.33339 (the DLC release patch) and onwards - removing tech such as volt pogos, changing the route drastically. These routes make use the DLC wishes to replace some of the slower base game wishes. Note that the below Sawtooth notes are the "optimal" route, but an evo route is provided, should someone prefer to run it.
 {{< admonition type=abstract title="TE SoS resources" open=false >}}
-Very few resources exist for now since it's incredibly new! but there is likely to be a board split for this new patch, and work in progress resources can be found in the milanote!
-[- Milanote (Notes)](https://app.milanote.com/1WbEZ11uqkHtUz/silksong-true-ending-10-sea-of-whimsy?p=Ug6mw9f6KRi)  
-No current guide, however the notes are very extensive, and you can always watch runs on [SRC](https://www.speedrun.com/silksong?h=true-ending-no-major-glitches&x=n2y0m18d-dloed1dn.qyzod221)  
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=te)  
+[- Sawtooth Notes Page](../te-notes/sawtooth-sos-te) (including brew usage in the related pages section)  
+[- Sawtooth Milanote (Notes)](https://app.milanote.com/1WbEZ11uqkHtUz/p=Ug6mw9f6KRi)  
+[- Sawtooth Savestate Pack](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.SoS.Sawtooth.Savestates.zip)  
+[- Evo Milanote (Notes)](https://app.milanote.com/1XHOfu14LHuu8d/p=Ug6mw9f6KRi)  
+[- Evo Savestate Pack](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.SoS.Evo.Savestates.zip)
 {{< /admonition >}}
 
 # True Ending All Glitches
