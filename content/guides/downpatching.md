@@ -222,6 +222,8 @@ Steps you can take if downpatching isn't working for you one way or another.
 
 **If it isn't launching the correct patch -**
 - Check you have correctly added the `steam_appid.txt` file to your folder, from Step 4 of the above guides
+- Ensure you have removed the depot folder from the Steam file tree (i.e. making sure it is no longer in `...steam\steamapps\...`) as mentioned in step 3
+- Ensure the depot is not inside a OneDrive managed folder as mentioned in step 3 for Windows users
 - Check you used the correct ID's for downloading 
 
 **If the game exe / app / file is running correctly, but the steam launch you created is not**
