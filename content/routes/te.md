@@ -35,9 +35,10 @@ This later patch True ending run is slower than the above route, as it cannot do
 With the excitement of the Sea of Sorrow DLC, many runners started running specifically with the DLC patches in mind. This meant running on 1.1.33339 (the DLC release patch) and onwards - removing tech such as volt pogos, changing the route drastically. These routes make use the DLC wishes to replace some of the slower base game wishes. Note that the below Sawtooth notes are the "optimal" route, but an evo route is provided, should someone prefer to run it.
 {{< admonition type=abstract title="TE SoS resources" open=false >}}
 [- Splits](https://hksplitmaker.com/?game=silksong&builtin=te)  
-[- Sawtooth Notes Page](../te-notes/sawtooth-sos-te) (including brew usage in the related pages section)  
+[- Sawtooth Notes Page](../te-notes/sawtooth-sos-te)  
 [- Sawtooth Milanote (Notes)](https://app.milanote.com/1WbEZ11uqkHtUz/p=Ug6mw9f6KRi)  
 [- Sawtooth Savestate Pack](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.SoS.Sawtooth.Savestates.zip)  
+[- Sawtooth Livesplit IL's](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.SoS.Sawtooth.Livesplit.IL.s.zip)  
 [- Evo Milanote (Notes)](https://app.milanote.com/1XHOfu14LHuu8d/p=Ug6mw9f6KRi)  
 [- Evo Savestate Pack](https://github.com/Noslepivy/The-Silksong-Speedrunning-Mega-Thread/releases/download/Downloads/TE.SoS.Evo.Savestates.zip)
 {{< /admonition >}}
