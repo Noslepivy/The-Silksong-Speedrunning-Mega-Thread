@@ -11,5 +11,6 @@ Disallow: /media/
 Disallow: /routes/
 Disallow: /skips/
 Disallow: /tech/
+Allow: /favicon.png
 
 Sitemap: https://www.silksong-megathread.fyi/sitemap.xml

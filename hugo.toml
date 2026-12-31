@@ -7,7 +7,7 @@ theme = 'LoveIt-Fork'
   images = ["/media/icons/smt-logo-white-small.png"]
 
 [params.app]
-  svgFavicon = "/media/icons/smt-logo-white-small.png"
+  svgFavicon = "/favicon.png"
 
 [params.header.title]
   name= ""
