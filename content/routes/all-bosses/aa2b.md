@@ -37,6 +37,14 @@ Currently no IL packs exist for this route.
 ## Outdated routes
 [- Golem AA2B Bells Route](https://docs.google.com/document/d/1w8pymwxMqiM_Ep6qMJJbcyxqf_a_7zgfrYxawWpy_tE)
 
+# No major glitches 1.1
+## Bimmy's AA2B 1.1
+The first official route made for AA2B 1.1 to include the new Sea of Sorrow content and bosses. Due to how new SoS is, these notes could be subject to change, and not many concrete resources exist for 1.1 categories just yet! Made by {{< person "https://www.youtube.com/@bimmy_123" Bimmy "Route Notes and resources" >}}
+{{< admonition type=abstract title="Bimmy AA2B 1.1 Resources" open=false >}}
+[- Splits](https://hksplitmaker.com/?game=silksong&builtin=all-act-two-bosses-11)  
+[- Notes Page](../aa2b-notes/bimmy-aa2b-sos)  
+{{< /admonition >}}
+
 # All Glitches
 Due to the nature of glitched categories being unpopular, there's not many resources for these categories. It's recommended to visit the [HKSR Discord](https://discord.com/invite/3JtHPsBjHD) for more information on glitched runs.
 - [Current AA2B AG World Record](https://www.speedrun.com/silksong/runs/z025w9jm)
