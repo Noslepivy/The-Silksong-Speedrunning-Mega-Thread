@@ -5,7 +5,7 @@ lightgallery: true
 lightgallerythumbnails: true
 ---
 >[!NOTE]
-> The Mist was reworked on patch 1.0.29242, this resulted in some tech like room juggling no longer working. You can still *somewhat* take advantage of juggling, such as juggling while at 8 rooms completed, so you can go down to a score of 7 and still exit to the right (or left if entering from Bilewater) as the final exit, to avoid an infinite loop of rooms.
+> The Mist was reworked on patch 1.0.29242, this resulted in some tech like room juggling no longer working. You can still *somewhat* take advantage of juggling, such as juggling while at 7+ score, so you can go down to a score of 6 and still exit to the right (or left if entering from Bilewater) as the final exit, to avoid an infinite loop of rooms.
 
 # The TLDR
 As a shorthand for how to traverse the mist -  
